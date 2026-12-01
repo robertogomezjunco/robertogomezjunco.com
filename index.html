@@ -284,7 +284,7 @@ footer .soc a{display:inline-flex;align-items:center;justify-content:center;min-
 @media(max-width:980px){.books{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:900px){.conf .wrap,.contact .wrap,.two,.video .wrap,.aud{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero-bg img,.quote-bg img{width:100%;-webkit-mask-image:none;mask-image:none}.hero-bg img{object-position:30% 0}.quote-bg img{object-position:50% 0}.hero-bg::after{background:linear-gradient(0deg,rgba(8,22,41,.9),rgba(8,22,41,0) 45%)}.hero-in{padding-top:42svh}.hero-copy,.facts{width:auto;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px)}.hero-copy{background:linear-gradient(180deg,rgba(8,22,41,0),rgba(8,22,41,.8) 90px,var(--navy2) 200px);padding-top:96px}.cta{margin-bottom:28px}.facts{background:var(--navy2);-webkit-backdrop-filter:none;backdrop-filter:none}.quote{align-items:flex-end;min-height:100svh;padding-bottom:0}.quote blockquote{width:auto;margin-inline:calc(-1*max(5vw,16px));padding:110px max(5vw,16px) 48px;background:linear-gradient(180deg,rgba(230,236,243,0),rgba(230,236,243,.9) 80px,#e6ecf3 150px)}.facts{padding-left:max(5vw,16px)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0;margin-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid #2a4266}.photo img{max-width:420px}}
 @media(max-width:900px){.hero-bg img.pimg{object-position:50% 0}.tlhead{min-height:100svh;padding-top:46svh;padding-bottom:0}.tlhead .wrap{width:auto;margin-inline:calc(-1*max(5vw,16px));padding:90px max(5vw,16px) 36px;background:linear-gradient(180deg,rgba(8,22,41,0),rgba(8,22,41,.85) 80px,var(--navy2) 170px)}.tlhead .lede,.tlhead h2{max-width:none}.nw{white-space:nowrap}.hero h1{font-size:min(44px,11.6vw)}}
-@media(max-width:760px){.halves{grid-template-columns:1fr;gap:12px}.hx{border:1px solid #2e4263;border-radius:6px;padding:14px 16px}.hx summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;min-height:44px}.hx summary::after{content:"+";font:700 28px/1 Inter,sans-serif;color:var(--gold)}.hx[open] summary::after{content:"–"}.hx summary p{margin:0!important}.hx[open] summary{margin-bottom:18px}}
+@media(max-width:760px){.halves{grid-template-columns:1fr;gap:12px}.hx{border:1px solid #2e4263;border-radius:6px;padding:14px 16px}.hx summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;min-height:44px}.dx{border-color:#3d5274}.dx summary h3{margin:0}.hx summary::after{content:"+";font:700 28px/1 Inter,sans-serif;color:var(--gold)}.hx[open] summary::after{content:"–"}.hx summary p{margin:0!important}.hx[open] summary{margin-bottom:18px}}
 @media(max-width:1260px){.pscroll{overflow-x:auto;margin-inline:calc(-1*max(5vw,16px));padding:4px max(5vw,16px) 12px}.pitch{min-width:1140px}.swipe{display:block}}
 @media(max-width:720px){nav .wrap>a:not(.btn){display:none}.mbtn{display:flex}nav .wrap{gap:10px}nav .long{display:none}.cols{grid-template-columns:minmax(0,1fr)}.cols>div{border-right:0;margin-right:0;border-bottom:1px solid var(--rule)}.dec{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-flow:row}.books{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.book{flex:0 0 42%;scroll-snap-align:start}.prow{grid-template-columns:minmax(0,1fr) 72px;gap:6px 10px}.prow .ptrack{grid-column:1/-1;grid-row:2}}
 </style>
@@ -391,7 +391,7 @@ footer .soc a{display:inline-flex;align-items:center;justify-content:center;min-
   </div>
 </div>
 <div class="wrap decwrap">
-  <h3>Decálogo periodístico</h3>
+  <details class="hx dx" open><summary><span><h3>Decálogo periodístico</h3></span></summary>
   <ol class="dec">
     <li>Asumir y ejercer con responsabilidad y honestidad el privilegiado rol que nos corresponde desempeñar.</li>
     <li>Decir lo que pensamos y sabemos, y no lo que alguien más nos dijo que “pensáramos” o “supiéramos”. Y al decir lo que se piensa, fundamentar lo que se dice, sustentarlo con los debidos argumentos... o argumentarlo con el adecuado sustento.</li>
@@ -404,6 +404,7 @@ footer .soc a{display:inline-flex;align-items:center;justify-content:center;min-
     <li>Tener siempre presente que esto del futbol, a final de cuentas, solamente es un maravilloso juego que cada quien desde su propio rol debe tratar de jugar lo mejor posible.</li>
     <li>Entender que el más importante de los juegos es el de la vida... y vivir en consecuencia.</li>
   </ol>
+  </details>
 </div></section>
 
 <section class="band video"><div class="wrap">
@@ -436,6 +437,7 @@ footer .soc a{display:inline-flex;align-items:center;justify-content:center;min-
     <h2>Contacto profesional</h2>
     <p class="lede">Para colaboraciones, conferencias y proyectos editoriales, cuéntenos su propuesta en el formulario. Cada solicitud se revisa directamente con Roberto.</p>
     <a class="btn" href="https://tally.so/r/jePYdQ">Enviar una propuesta</a>
+    <p class="small" style="margin-top:10px">Consulta nuestro <a href="privacidad.html">aviso de privacidad</a>.</p>
     <p class="mail"><span>También por correo</span>rgomezjuncolivas@gmail.com</p>
   </div>
   <ol class="steps">
@@ -470,7 +472,7 @@ footer .soc a{display:inline-flex;align-items:center;justify-content:center;min-
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Fotografía ampliada"><button type="button" class="lbp" aria-label="Anterior">‹</button><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure><button type="button" class="lbn" aria-label="Siguiente">›</button><button type="button" class="lbx" aria-label="Cerrar">×</button></div>
 
 <footer class="band" style="padding-block:28px"><div class="wrap">
-  <span>Roberto Gómez Junco · Monterrey, México<br><small>Fotografías de portada: Sara Escobar</small></span>
+  <span>Roberto Gómez Junco · Monterrey, México<br><small>Fotografías de portada: Sara Escobar · <a href="privacidad.html" style="color:inherit">Aviso de privacidad</a></small></span>
   <span class="soc"><a href="https://x.com/rgomezjunco" aria-label="X" title="X"><svg class="ico"><use href="#i-x"/></svg></a><a href="https://www.facebook.com/rgomezjunco" aria-label="Facebook" title="Facebook"><svg class="ico"><use href="#i-facebook"/></svg></a><a href="https://www.youtube.com/@rgomezjunco" aria-label="YouTube" title="YouTube"><svg class="ico"><use href="#i-youtube"/></svg></a><a href="https://www.tiktok.com/@robertogomezjunco" aria-label="TikTok" title="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a><a href="https://www.instagram.com/robertogomezjunco" aria-label="Instagram" title="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a><a href="https://www.threads.net/@robertogomezjunco" aria-label="Threads" title="Threads"><svg class="ico"><use href="#i-threads"/></svg></a><a href="https://open.spotify.com/show/6sBVJliM6WbaRogFRi3ZrN" aria-label="Spotify" title="Spotify"><svg class="ico"><use href="#i-spotify"/></svg></a><a href="https://www.amazon.com.mx/stores/Roberto-G%C3%B3mez-Junco/author/B076CZGC1V">Amazon</a></span>
 </div></footer>
 
