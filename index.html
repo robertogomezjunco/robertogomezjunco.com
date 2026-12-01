@@ -61,34 +61,44 @@ nav .btn{padding:8px 14px;font-size:14px;min-height:38px;gap:.28em}
 .tl{background:var(--navy2);color:#fff}
 .tl h2{color:#fff}
 .tl .lede{color:#c9d3e2;max-width:46em}
-.tl .lede i{font-style:italic;color:#fff}
+.tl .lede i{display:block;font-style:italic;color:#fff;margin-top:4px}
 .tl .lede small{display:block;font:600 13px/1.4 Inter,sans-serif;color:#9fb0c8;margin-top:8px;font-style:normal}
-.pitch{position:relative;display:grid;grid-template-columns:1fr 1fr;margin-top:34px;border:2px solid rgba(255,255,255,.78);border-radius:4px;background:repeating-linear-gradient(90deg,#0f4a2c 0 6.25%,#13552f 6.25% 12.5%);font-family:Inter,sans-serif;overflow:hidden}
-.half-p{position:relative;padding:22px clamp(18px,3vw,44px) 16px}
-.half-p+.half-p{border-left:2px solid rgba(255,255,255,.78);padding-left:clamp(60px,6vw,96px)}
-.half-p:first-child{padding-right:clamp(60px,6vw,96px)}
-.cc{position:absolute;left:0;top:50%;width:min(120px,12vw);aspect-ratio:1;border:2px solid rgba(255,255,255,.78);border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;display:grid;place-items:center}
-.cc::after{content:"";width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.85)}
-.box{position:absolute;top:22%;bottom:22%;width:3.5%;border:2px solid rgba(255,255,255,.78);pointer-events:none}
-.box.l{left:-2px;border-left:0}.box.r{right:-2px;border-right:0}
-.ph{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#d6e6da;margin:0 0 14px}
-.ph b{color:#fff;font-size:15px;letter-spacing:0;text-transform:none;margin-right:6px}
-.trk{position:relative;height:42px;margin-bottom:6px}
-.trk>span{position:absolute;bottom:0;height:12px;border-radius:2px}
-.trk>span em{position:absolute;left:0;bottom:16px;font:700 12px/1 Inter,sans-serif;font-style:normal;color:#fff;white-space:nowrap}
-.trk>span em s{text-decoration:none}
-.trk .rl{position:absolute;left:0;top:0;font-size:11px;color:#a9c7b2;text-transform:uppercase;letter-spacing:.06em}
-.pins{position:relative;height:44px;margin-top:4px}
-.pins span{position:absolute;top:0;transform:translateX(-50%);text-align:center;font:600 11px/1.25 Inter,sans-serif;color:#e8f2ea;white-space:nowrap}
-.pins span::before{content:"";display:block;width:2px;height:10px;margin:0 auto 3px;background:var(--gold)}
-.pins span.lo{top:18px}.pins span.lo::before{height:28px;margin-top:-18px}
-.pins span.e0{transform:none;text-align:left}.pins span.e0::before{margin-left:0}.pins span.e1{transform:translateX(-100%);text-align:right}.pins span.e1::before{margin-right:0}
-.pins b{color:var(--gold);font-weight:800}
-.wc{position:relative;height:22px}
-.wc i{position:absolute;top:4px;width:13px;height:13px;margin-left:-6px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 5px #13552f}
-.axis{position:relative;height:18px;border-top:1px solid rgba(255,255,255,.35);margin-top:8px}
-.axis span{position:absolute;top:4px;transform:translateX(-50%);font-size:11px;color:#a9c7b2}
-.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
+.hint{font:500 14px/1.5 Inter,sans-serif;color:#9fb0c8;margin:18px 0 0}
+.pscroll{margin-top:14px}
+.pitch{position:relative;aspect-ratio:105/68;border-radius:6px;background:repeating-linear-gradient(90deg,#0f4a2c 0 7.142857%,#13552f 7.142857% 14.285714%);font-family:Inter,sans-serif;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.pitch>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pitch .ttl{position:absolute;top:4%;margin:0;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#cfe3d4}
+.pitch .ttl b{display:block;font-size:clamp(17px,1.7vw,22px);letter-spacing:-.01em;text-transform:none;color:#fff;margin-bottom:3px}
+.pitch .lnl{position:absolute;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#a9c7b2;transform:translateY(-50%);white-space:nowrap}
+.bar{position:absolute;height:12px;margin-top:-6px;border-radius:2px;border:0;padding:0;cursor:pointer}
+.bar em{position:absolute;left:0;bottom:17px;font:700 12px/1 Inter,sans-serif;font-style:normal;color:#fff;white-space:nowrap;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.45)}
+.bar.lo em{bottom:auto;top:17px}
+.mk{position:absolute;transform:translate(-9px,-50%);display:flex;align-items:center;gap:7px;background:none;border:0;padding:0;cursor:pointer;color:#fff;font:600 12.5px/1.2 Inter,sans-serif;white-space:nowrap;text-align:left}
+.mk.lft{flex-direction:row-reverse;transform:translate(calc(-100% + 9px),-50%)}
+.mk.ctr{flex-direction:column;transform:translate(-50%,-9px);gap:6px;text-align:center}
+.mk i{flex:none;width:18px;height:18px;border-radius:50%;background:#fff;border:4px solid var(--gold);transition:transform .15s}
+.mk span{text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.mk span b{color:#f3d58a;font-weight:800;margin-right:4px}
+.ball{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;border:0;padding:0;cursor:pointer;background:radial-gradient(circle,#13552f 0 3px,#fff 3.5px);box-shadow:0 1px 3px rgba(0,0,0,.4);transition:transform .15s}
+.bk{position:absolute;width:15px;height:22px;margin:-11px 0 0 -7px;border:0;padding:0;cursor:pointer;background:#fff center/cover;box-shadow:0 2px 5px rgba(0,0,0,.5);transition:transform .15s}
+.tick{position:absolute;top:95%;transform:translate(-50%,-50%);font-size:11px;color:#a9c7b2}
+.mk:hover i,.mk:focus-visible i,.mk.on i,.ball:hover,.ball:focus-visible,.ball.on,.bk:hover,.bk:focus-visible,.bk.on{transform:scale(1.3)}
+.bar:hover,.bar:focus-visible,.bar.on{outline:2px solid #fff;outline-offset:2px}
+.pitch button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.tip{position:absolute;z-index:6;width:310px;background:#fff;color:#0b1f3a;border-radius:6px;box-shadow:0 24px 48px -12px rgba(0,0,0,.6);overflow:hidden;text-align:left}
+.tip img{display:block;width:100%;height:160px;object-fit:cover;object-position:50% 30%}
+.tip img.cover{height:220px;object-fit:contain;background:#eef1f5;padding:12px 0}
+.tip .tb{padding:14px 16px 16px}
+.tip .y{display:block;font:900 17px/1 Inter,sans-serif;color:#8a6a1f;margin-bottom:6px}
+.tip b{display:block;font:800 16px/1.3 Inter,sans-serif;margin-bottom:6px;color:#0b1f3a}
+.tip p{font-size:15px;line-height:1.5;color:#3b4d68;margin:0}
+.tip q{display:block;quotes:"“" "”";font-style:italic;font-size:15px;line-height:1.5;margin-top:10px;padding-left:10px;border-left:2px solid var(--gold);color:#0b1f3a}
+.tip .chips span{color:#3b4d68;border-color:#d5dce6}
+.tip a.amz{display:inline-block;margin-top:10px;font:700 14px Inter,sans-serif;color:#0b1f3a}
+.tip .x{display:none;position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(11,31,58,.75);color:#fff;font:700 20px/1 Inter,sans-serif;cursor:pointer}
+.tip.sheet{position:fixed;left:12px;right:12px;bottom:12px;width:auto;max-width:520px;margin:0 auto;max-height:72vh;overflow:auto;z-index:100}
+.tip.sheet .x{display:block}
+.swipe{display:none;font:600 13px Inter,sans-serif;color:#9fb0c8;margin:8px 0 0}
 .halves{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);margin-top:44px}
 .halves h3{font-size:22px;color:#fff;margin:0 0 4px}
 .halves h3+p{font:600 13px/1.4 Inter,sans-serif;color:#9fb0c8;margin:0 0 18px}
@@ -103,7 +113,7 @@ nav .btn{padding:8px 14px;font-size:14px;min-height:38px;gap:.28em}
 .ev li.ht::before{background:#fff;border-color:#fff}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .chips span{font:600 12px/1 Inter,sans-serif;padding:6px 9px;border:1px solid #3d5274;border-radius:20px;color:#dbe3ee}
-.tl .src{font:500 13px/1.5 Inter,sans-serif;color:#8193ad;margin-top:8px}
+.tl .src{font:500 13px/1.6 Inter,sans-serif;color:#8193ad;margin-top:12px}
 .quote{min-height:92svh;display:flex;align-items:center;color:#0b1f3a}
 .quote>.wrap{width:100%}
 .quote-bg{background:#e6ecf3}
@@ -141,7 +151,7 @@ nav .btn{padding:8px 14px;font-size:14px;min-height:38px;gap:.28em}
 .cover i{display:block;width:28px;height:2px;background:var(--gold)}
 .book span{font:600 13px/1.4 Inter,sans-serif;margin-top:4px;color:var(--mute)}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.plat{margin-top:24px;font-family:Inter,sans-serif}
+.plat{margin-top:0;font-family:Inter,sans-serif}
 .prow{display:grid;grid-template-columns:230px minmax(0,1fr) 84px;gap:16px;align-items:center;padding:12px 0;border-top:1px solid var(--rule);text-decoration:none}
 .prow:hover .pname{text-decoration:underline}
 .pname{font-weight:800;font-size:16px;display:flex;align-items:center;gap:12px;min-width:0}
@@ -171,7 +181,9 @@ footer .ico{width:18px;height:18px}
 .dec li{counter-increment:d;display:grid;grid-template-columns:34px minmax(0,1fr);padding:10px 0;border-top:1px solid #2a4266;font-size:16px;color:#e6ecf5}
 .dec li::before{content:counter(d);font:900 18px/1.3 Inter,sans-serif;color:var(--gold)}
 .aud{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:10px;font-family:Inter,sans-serif}
-.aud h3{font-size:16px;margin-bottom:12px}
+.aud h3{font-size:16px;margin:0 0 12px}
+.ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 32px;flex-wrap:wrap;margin-bottom:28px}
+.ahead .lede{margin:6px 0 0}
 .vrow{display:grid;grid-template-columns:96px minmax(0,1fr) 64px;gap:12px;align-items:center;padding:8px 0;font-size:15px}
 .vrow b{text-align:right;font-weight:900;white-space:nowrap}
 .gender{display:flex;height:34px;border-radius:2px;overflow:hidden;font:800 14px/34px Inter,sans-serif;color:#fff}
@@ -203,13 +215,14 @@ footer .soc a{display:inline-flex}
 @media(max-width:980px){.books{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:900px){.conf .wrap,.contact .wrap,.two,.video .wrap,.aud{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero-bg img,.quote-bg img{width:100%;-webkit-mask-image:none;mask-image:none}.hero-bg img{object-position:30% 0}.quote-bg img{object-position:50% 0}.hero-bg::after{background:linear-gradient(0deg,rgba(8,22,41,.9),rgba(8,22,41,0) 45%)}.hero-in{padding-top:42svh}.hero-copy,.facts{width:auto;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px)}.hero-copy{background:linear-gradient(180deg,rgba(8,22,41,0),rgba(8,22,41,.8) 90px,var(--navy2) 200px);padding-top:96px}.cta{margin-bottom:28px}.facts{background:var(--navy2);-webkit-backdrop-filter:none;backdrop-filter:none}.quote{align-items:flex-end;min-height:100svh;padding-bottom:0}.quote blockquote{width:auto;margin-inline:calc(-1*max(5vw,16px));padding:110px max(5vw,16px) 48px;background:linear-gradient(180deg,rgba(230,236,243,0),rgba(230,236,243,.9) 80px,#e6ecf3 150px)}.facts{padding-left:max(5vw,16px)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0;margin-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid #2a4266}.photo img{max-width:420px}}
 @media(max-width:900px){.nw{white-space:nowrap}.hero h1{font-size:min(44px,11.6vw)}}
-@media(max-width:760px){.pitch{grid-template-columns:1fr}.half-p+.half-p{border-left:0;border-top:2px solid rgba(255,255,255,.78)}.box{display:none}.cc{width:84px;left:50%;top:0}.half-p:first-child{padding-bottom:50px}.half-p:first-child{padding-right:clamp(18px,3vw,44px)}.half-p+.half-p{padding-left:clamp(18px,3vw,44px);padding-top:56px}.trk>span em{font-size:11px}.halves{grid-template-columns:1fr}.trk>span em s{display:none}.trk>span em::after{content:attr(data-s)}}
+@media(max-width:760px){.halves{grid-template-columns:1fr}}
+@media(max-width:1260px){.pscroll{overflow-x:auto;margin-inline:calc(-1*max(5vw,16px));padding:4px max(5vw,16px) 12px}.pitch{min-width:1140px}.swipe{display:block}}
 @media(max-width:720px){nav a:not(.btn){display:none}nav .long{display:none}.cols{grid-template-columns:minmax(0,1fr)}.cols>div{border-right:0;margin-right:0;border-bottom:1px solid var(--rule)}.dec{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-flow:row}.books{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.book{flex:0 0 42%;scroll-snap-align:start}.prow{grid-template-columns:minmax(0,1fr) 72px;gap:6px 10px}.prow .ptrack{grid-column:1/-1;grid-row:2}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-x" viewBox="0 0 24 24"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></symbol><symbol id="i-facebook" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol><symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol><symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol><symbol id="i-threads" viewBox="0 0 24 24"><path d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"/></symbol><symbol id="i-spotify" viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></symbol></svg>
-<nav><div class="wrap"><b>Roberto Gómez Junco</b><a href="#trayectoria">Trayectoria</a><a href="#libros">Libros</a><a href="#conferencia">Conferencia</a><a href="#colaboraciones">Colaboraciones</a><a class="btn" href="#contacto">Contacto<span class="long">profesional</span></a></div></nav>
+<nav><div class="wrap"><b>Roberto Gómez Junco</b><a href="#audiencia">Audiencia</a><a href="#linea">Trayectoria</a><a href="#libros">Libros</a><a href="#conferencia">Conferencia</a><a href="#colaboraciones">Colaboraciones</a><a class="btn" href="#contacto">Contacto<span class="long">profesional</span></a></div></nav>
 
 <header class="band hero win">
   <div class="win-bg hero-bg" aria-hidden="true"><img src="img/estadio.webp" alt="" width="1150" height="1280" fetchpriority="high"></div>
@@ -217,7 +230,7 @@ footer .soc a{display:inline-flex}
     <div class="hero-copy">
     <h1>Roberto <span class="nw">Gómez Junco</span></h1>
     <p class="lede">Exfutbolista y analista de futbol. Columnista en Grupo Reforma desde 1989 y en televisión desde 1993.</p>
-    <div class="cta"><a class="btn" href="https://www.youtube.com/@rgomezjunco">Ver sus análisis</a><a class="btn ghost" href="#contacto">Contacto profesional</a></div>
+    <div class="cta"><a class="btn" href="https://www.youtube.com/@rgomezjunco">Ver sus análisis</a><a class="btn ghost" href="#colaboraciones">Colaboraciones</a></div>
     </div>
     <div class="facts">
       <div><strong>2.5 M</strong><span>seguidores en sus redes sociales</span></div>
@@ -228,51 +241,42 @@ footer .soc a{display:inline-flex}
   </div>
 </header>
 
-<section class="band video"><div class="wrap">
-  <div>
-    <h2>¿Qué es el futbol?</h2>
-    <p class="lede" style="color:#c9d3e2">La pregunta que lo ha acompañado desde la cancha hasta la cabina.</p>
-  </div>
-  <div>
-    <a class="player" id="player" href="https://www.youtube.com/watch?v=3rpzIMKzwww" style="background-image:url(img/mic.webp)" aria-label="Reproducir el video ¿Qué es el futbol?"><span class="pbtn"><span></span></span></a>
-    <a class="yt" href="https://www.youtube.com/watch?v=3rpzIMKzwww">Ver en YouTube</a>
-  </div>
-</div></section>
-
-<section class="band" id="trayectoria"><div class="wrap two">
-  <figure class="photo" style="margin:0"><img src="img/seleccion-1980.webp" alt="Roberto Gómez Junco con el uniforme de la Selección Mexicana" width="700" height="965" loading="lazy"><figcaption>Con la Selección Mexicana.</figcaption></figure>
-  <div>
-    <h2>Del balón a la pluma y el micrófono</h2>
-    <p>Nació en Monterrey en 1956. Debutó en Primera División en 1976 con Atlético Español y jugó después en Tigres, con el que fue campeón de liga, Monterrey, Guadalajara y Toluca, antes de cerrar su carrera en Tigres en 1988. Fue seleccionado nacional en 1980.</p>
-    <p>Es licenciado en Ciencias de la Comunicación. Escribe su columna en Grupo Reforma desde 1989, comenzó en la radio en 1991 y llegó a la televisión nacional en 1993. Trabajó en TV Azteca y en Televisa, y desde 2012 es analista de ESPN en Futbol Picante y Equipo F. Participa como invitado en Tercer Grado Deportivo, de Televisa.</p>
-    <p>Desde 2019 publica sus análisis en YouTube, y hoy también en TikTok, Instagram, Facebook, X y Threads. En su podcast, <a href="https://open.spotify.com/show/6sBVJliM6WbaRogFRi3ZrN">Diálogos sin Balón</a>, conversa con invitados del futbol y de otros ámbitos.</p>
+<section class="band" id="audiencia"><div class="wrap">
+  <div class="ahead"><div><h2>Audiencia</h2><p class="lede">Dónde seguirlo y quién lo sigue.</p></div><a class="btn line" href="#colaboraciones">Formatos de colaboración</a></div>
+  <div class="aud">
+    <div><h3>Seguidores por plataforma</h3><div class="plat" id="plat"></div><p class="small">Al 29 de noviembre de 2026.</p></div>
+    <div><h3>Vistas de sus videos en 28 días, noviembre de 2026</h3><div id="views"></div>
+      <h3 style="margin-top:30px">Perfil de la audiencia</h3>
+      <div class="gender" role="img" aria-label="94% hombres, 6% mujeres"><div style="flex:94;background:var(--bar)">94% hombres</div><div style="flex:6;background:var(--gold)"></div></div>
+      <div class="kv">
+        <p><b>35 a 44 años</b>el grupo de edad más numeroso, dentro de un núcleo de 25 a 54</p>
+        <div><p style="margin:0"><b>Principales estados</b></p><ol class="states"><li>Estado de México</li><li>Nuevo León</li><li>Jalisco</li><li>Puebla</li><li>Quintana Roo</li></ol></div>
+      </div>
+    </div>
   </div>
 </div></section>
 
 <section class="band tl" id="linea"><div class="wrap">
   <h2>Noventa minutos</h2>
-  <p class="lede">Su vida profesional en dos tiempos, como la cuenta él mismo. <i>“Noventa minutos para sintetizar una vida, para comprimirla al máximo.”</i><small>Yo Conmigo, 2023</small></p>
-  <div class="pitch" role="img" aria-label="Línea de tiempo: de 1975 a 1988 como futbolista en Atlético Español, Tigres, Monterrey, Chivas, Toluca y Tigres; desde 1989 columnista en Grupo Reforma y analista en radio y televisión: TV Azteca, Televisa y ESPN; ocho Mundiales cubiertos de 1994 a 2022.">
-    <div class="box l"></div><div class="box r"></div>
-    <div class="half-p">
-      <p class="ph"><b>Primer tiempo</b> En la cancha · 1975–1988</p>
-      <div class="trk"><span style="left:1.54%;width:17.69%;background:repeating-linear-gradient(90deg,#f4f4f4 0 7px,#1b1b1b 7px 10px)"><em data-s="AE"><s>Atl. Español</s></em></span><span style="left:19.23%;width:23.08%;background:#f2a900"><em data-s="TIG"><s>Tigres</s></em></span><span style="left:42.31%;width:16.15%;background:#2350a8"><em data-s="MTY"><s>Monterrey</s></em></span><span style="left:58.46%;width:14.62%;background:repeating-linear-gradient(90deg,#d0102e 0 7px,#f4f4f4 7px 11px)"><em data-s="CHV"><s>Chivas</s></em></span><span style="left:73.08%;width:12.31%;background:#c8202f"><em data-s="TOL"><s>Toluca</s></em></span><span style="left:85.38%;width:14.62%;background:#f2a900"><em data-s="TIG"><s>Tigres</s></em></span></div>
-      <div class="pins"><span style="left:10.77%"><b>76</b> Debut</span><span style="left:26.15%" class="lo"><b>78</b> Campeón</span><span style="left:40.00%"><b>80</b> Selección</span><span style="left:65.38%" class="lo"><b>83</b> Semifinal</span><span style="left:73.08%"><b>84</b> Final</span></div>
-      <div class="axis"><span style="left:0.00%">1975</span><span style="left:38.46%">1980</span><span style="left:76.92%">1985</span><span style="left:100.00%">1988</span></div>
-    </div>
-    <div class="half-p">
-      <div class="cc"></div><p class="ph"><b>Segundo tiempo</b> La pluma y el micrófono · 1989–hoy</p>
-      <div class="trk" style="height:30px"><span style="left:0.00%;width:100.00%;background:#efe6cf"><em data-s="Reforma"><s>Columna en Grupo Reforma</s></em></span></div>
-      <div class="trk" style="height:30px"><span style="left:5.41%;width:8.92%;background:#9fb0c8"><em data-s=""><s>Radio</s></em></span><span style="left:14.32%;width:26.22%;background:#dbe3ee"><em data-s="TV Azteca"><s>TV Azteca</s></em></span><span style="left:44.59%;width:4.05%;background:#9fb0c8"><em data-s=""><s>W</s></em></span><span style="left:48.65%;width:15.81%;background:#dbe3ee"><em data-s="Televisa"><s>Televisa</s></em></span><span style="left:64.46%;width:35.54%;background:#c9a24a"><em data-s="ESPN"><s>ESPN</s></em></span></div>
-      <div class="wc" aria-hidden="true"><i style="left:14.86%" title="Mundial 1994"></i><i style="left:25.68%" title="Mundial 1998"></i><i style="left:36.49%" title="Mundial 2002"></i><i style="left:47.30%" title="Mundial 2006"></i><i style="left:58.11%" title="Mundial 2010"></i><i style="left:68.92%" title="Mundial 2014"></i><i style="left:79.73%" title="Mundial 2018"></i><i style="left:90.54%" title="Mundial 2022"></i></div>
-      <div class="pins"><span class="e0" style="left:0.81%"><b>89</b> Columna</span><span class="lo" style="left:14.32%"><b>94</b> DeporTV</span><span style="left:49.46%"><b>2007</b> Televisa</span><span class="lo" style="left:64.46%"><b>2012</b> ESPN</span><span class="e1" style="left:93.24%"><b>2023</b> Libro</span></div>
-      <div class="axis"><span style="left:0.00%">1989</span><span style="left:29.73%">2000</span><span style="left:56.76%">2010</span><span style="left:83.78%">2020</span><span style="left:100%">Hoy</span></div>
-    </div>
-  </div>
-  <p class="src">Los círculos blancos marcan los ocho Mundiales que ha cubierto en sitio. Fuente: Yo Conmigo (2023).</p>
+  <p class="lede">Su vida profesional en dos tiempos, como la cuenta él mismo.<i>“Noventa minutos para sintetizar una vida, para comprimirla al máximo.”</i><small>Yo Conmigo, 2023</small></p>
+  <p class="hint">Pase el cursor sobre la cancha, o tóquela en el celular, para ver cada momento.</p>
+  <div class="pscroll"><div class="pitch" id="pitch" role="group" aria-label="Línea de tiempo en una cancha: primer tiempo como futbolista, de 1974 a 1988; segundo tiempo como columnista y analista, de 1989 a hoy.">
+    <svg viewBox="0 0 105 68" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2" vector-effect="non-scaling-stroke">
+      <rect x="1.5" y="1.5" width="102" height="65" vector-effect="non-scaling-stroke"/><line x1="52.5" y1="1.5" x2="52.5" y2="66.5" vector-effect="non-scaling-stroke"/><circle cx="52.5" cy="34" r="9.15" vector-effect="non-scaling-stroke"/>
+      <rect x="1.5" y="13.85" width="16.5" height="40.3" vector-effect="non-scaling-stroke"/><rect x="1.5" y="24.84" width="5.5" height="18.32" vector-effect="non-scaling-stroke"/><path d="M18 26.69A9.15 9.15 0 0 1 18 41.31" vector-effect="non-scaling-stroke"/>
+      <rect x="87" y="13.85" width="16.5" height="40.3" vector-effect="non-scaling-stroke"/><rect x="98" y="24.84" width="5.5" height="18.32" vector-effect="non-scaling-stroke"/><path d="M87 26.69A9.15 9.15 0 0 0 87 41.31" vector-effect="non-scaling-stroke"/>
+      <path d="M1.5 2.5A1 1 0 0 0 2.5 1.5M102.5 1.5A1 1 0 0 0 103.5 2.5M1.5 65.5A1 1 0 0 1 2.5 66.5M103.5 65.5A1 1 0 0 1 102.5 66.5" vector-effect="non-scaling-stroke"/></g>
+      <g fill="rgba(255,255,255,.7)"><circle cx="52.5" cy="34" r=".45"/><circle cx="12.5" cy="34" r=".4"/><circle cx="92.5" cy="34" r=".4"/></g></svg>
+    <p class="ttl" style="left:3%"><b>Primer tiempo</b>En la cancha · 1974–1988</p>
+    <p class="ttl" style="left:60%"><b>Segundo tiempo</b>La pluma y el micrófono · 1989–hoy</p>
+    <div id="pdata"></div>
+    <div class="tip" id="tip" hidden role="dialog" aria-live="polite"></div>
+  </div></div>
+  <p class="swipe">Deslice para recorrer la cancha →</p>
+  <p class="src">Los círculos blancos marcan los ocho Mundiales que ha cubierto en sitio.<br>Fuente: Yo Conmigo (2023).</p>
   <div class="halves">
-    <div><h3>Primer tiempo</h3><p>En la cancha · 1975–1988</p><ol class="ev"><li style="--k:#9fb0c8"><span class="y">1974</span><b>La apuesta</b><p>Al terminar la preparatoria intenta combinar estudio y futbol, y elige el futbol. La carrera de ingeniería se queda en dos o tres clases.</p><q>Es una apuesta que pocos ganan, un riesgo que miles corren.</q></li><li style="--k:#f4f4f4"><span class="y">1976</span><b>Debut en Primera División</b><p>Con el Atlético Español, como relevo ante el León en el Estadio Azteca, dos meses después de cumplir 20 años. Semanas más tarde anota su primer gol, ante la U de Nuevo León.</p><q>Después de esos doce minutos comprendo aquello de sentirse en las nubes, o más allá.</q></li><li style="--k:#f2a900"><span class="y">1977</span><b>Tigres</b><p>En su primer entrenamiento, el 14 de julio, un golpe de calor lo deja inconsciente y lo lleva al hospital.</p><q>Registro esa fecha como un nuevo nacimiento.</q></li><li style="--k:#f2a900"><span class="y">1978</span><b>Campeón de liga</b><p>Abre el marcador del Clásico Regiomontano que termina 4-2 y marca el inicio del camino al título. Una lesión de rodilla en cuartos de final le impide jugar la semifinal y la final.</p></li><li style="--k:#1f9d55"><span class="y">1980</span><b>Selección Mexicana</b><p>Tres partidos bajo la dirección de Raúl Cárdenas y un gol a Hungría en el Estadio Azteca.</p></li><li style="--k:#2350a8"><span class="y">1980</span><b>Monterrey</b><p>Con Héctor Hugo Eugui anota el único gol de un Monterrey-América y dos goles en el Estadio Cuauhtémoc que llevan al equipo a la Liguilla 81-82.</p></li><li style="--k:#d0102e"><span class="y">1983</span><b>Chivas</b><p>Llega al Guadalajara de Alberto Guerra. En la semifinal de 1983 el equipo remonta al América en el Estadio Azteca, con el gol definitivo de Sammy Rivas tras su pase.</p><q>Me estremece y deja en mi memoria una marca indeleble el multitudinario ¡“Chivas, Chivas”! en el Coloso de Santa Úrsula.</q></li><li style="--k:#d0102e"><span class="y">1984</span><b>La Final ante el América</b><p>Abre la serie de penales que elimina a Pumas en la semifinal y juega la Final contra el América.</p></li><li style="--k:#c8202f"><span class="y">1984</span><b>Toluca y regreso a Tigres</b><p>Dos temporadas en Toluca, donde anota el único gol de cabeza de su carrera, y en 1986 el regreso a Monterrey para cerrar su etapa como futbolista.</p></li><li class="ht"><span class="y">1988</span><b>Medio tiempo</b><p>Deja de jugar después de trece años como profesional.</p><q>En la cancha pude haber hecho más, pero sólo queda lo que hice.</q></li></ol></div>
-    <div><h3>Segundo tiempo</h3><p>La pluma y el micrófono · 1989–hoy</p><ol class="ev"><li style="--k:#efe6cf"><span class="y">1989</span><b>Primera columna</b><p>Envía cinco artículos a Ramón Alberto Garza. Su primera columna en El Norte, de Grupo Reforma, se publica el sábado 14 de enero, día de un Rayados-Tigres.</p><q>Ya no es el futbol en la cancha y lo que se siente jugarlo. Es lo que pienso al observarlo.</q></li><li style="--k:#9fb0c8"><span class="y">1991</span><b>Radio y televisión</b><p>Primeros enlaces telefónicos desde Monterrey con Rafael Puente y Gerardo Peña. En 1993, tras una llamada de André Marín, llega a la televisión nacional.</p></li><li style="--k:#dbe3ee"><span class="y">1994</span><b>DeporTV</b><p>En abril se suma a la mesa de José Ramón Fernández y Carlos Albert, junto a Francisco Javier González, en Imevisión, que pronto sería TV Azteca. Ahí permanece diez años.</p></li><li style="--k:#dbe3ee"><span class="y">2007</span><b>Televisa</b><p>Llega invitado por Javier Alarcón, tras su paso por la radio en Estadio W.</p><q>Percibo el genuino intento de ejercer un periodismo deportivo con el que yo comulgo.</q></li><li style="--k:#c9a24a"><span class="y">2012</span><b>ESPN</b><p>A finales de 2012 encuentra un nuevo espacio. Hoy participa en Futbol Picante y Equipo F.</p><q>Una ESPléNdida oportunidad que aprovecho al máximo.</q></li><li style="--k:#ffffff"><span class="y">1994–2022</span><b>Ocho Mundiales, vistos de cerca</b><p>Sin interrupción, en las sedes donde se jugaron los partidos.</p><div class="chips"><span>Dallas 1994</span><span>París 1998</span><span>Seúl 2002</span><span>Múnich 2006</span><span>Johannesburgo 2010</span><span>Río de Janeiro 2014</span><span>Moscú 2018</span><span>Doha 2022</span></div><q>El Mundial que no jugué lo suplo como consuelo y como puedo con los que he visto de cerca.</q></li><li style="--k:#ffffff"><span class="y">2019</span><b>YouTube</b><p>Empieza a publicar sus análisis en video; hoy también en TikTok, Instagram, Facebook, X y Threads.</p></li><li style="--k:#efe6cf"><span class="y">2023</span><b>Yo Conmigo</b><p>Después de novela, verso y ensayo futbolero, publica sus memorias.</p><q>Aprendí a ser más feliz desde que dejé de preocuparme por mis músculos y empecé a ponerle más atención a las neuronas.</q></li><li style="--k:#c9a24a"><span class="y">Hoy</span><b>Sigue en la cancha, desde la cabina</b><p>Columna en Grupo Reforma, análisis en ESPN y en sus redes.</p><q>Tanto disfruto lo que hago, que dejaré de hacerlo cuando cumpla ochenta años o cuando muera, lo que suceda primero.</q></li></ol></div>
+    <div><h3>Primer tiempo</h3><p>En la cancha · 1974–1988</p><ol class="ev"><li id="a74" style="--k:#9fb0c8"><span class="y">1974</span><b>La apuesta</b><p>Al terminar la preparatoria intenta combinar estudio y futbol, y elige el futbol. La carrera de ingeniería se queda en dos o tres clases.</p><q>Es una apuesta que pocos ganan, un riesgo que miles corren.</q></li><li id="d76" style="--k:#f4f4f4"><span class="y">1976</span><b>Debut en Primera División</b><p>Con el Atlético Español, como relevo ante el León en el Estadio Azteca, dos meses después de cumplir 20 años. Semanas más tarde anota su primer gol, ante la U de Nuevo León.</p><q>Después de esos doce minutos comprendo aquello de sentirse en las nubes, o más allá.</q></li><li id="t77" style="--k:#f2a900"><span class="y">1977</span><b>Tigres</b><p>En su primer entrenamiento, el 14 de julio, un golpe de calor lo deja inconsciente y lo lleva al hospital.</p><q>Registro esa fecha como un nuevo nacimiento.</q></li><li id="c78" style="--k:#f2a900"><span class="y">1978</span><b>Campeón de liga</b><p>Abre el marcador del Clásico Regiomontano que termina 4-2 y marca el inicio del camino al título. Una lesión de rodilla en cuartos de final le impide jugar la semifinal y la final.</p></li><li id="s80" style="--k:#1f9d55" data-img="img/seleccion-1980.webp"><span class="y">1980</span><b>Selección Mexicana</b><p>Tres partidos bajo la dirección de Raúl Cárdenas y un gol a Hungría en el Estadio Azteca.</p></li><li id="m80" style="--k:#2350a8"><span class="y">1980</span><b>Monterrey</b><p>Con Héctor Hugo Eugui anota el único gol de un Monterrey-América y dos goles en el Estadio Cuauhtémoc que llevan al equipo a la Liguilla 81-82.</p></li><li id="ch83" style="--k:#d0102e"><span class="y">1983</span><b>Chivas</b><p>Llega al Guadalajara de Alberto Guerra. En la semifinal de 1983 el equipo remonta al América en el Estadio Azteca, con el gol definitivo de Sammy Rivas tras su pase.</p><q>Me estremece y deja en mi memoria una marca indeleble el multitudinario ¡“Chivas, Chivas”! en el Coloso de Santa Úrsula.</q></li><li id="f84" style="--k:#d0102e"><span class="y">1984</span><b>La Final ante el América</b><p>Abre la serie de penales que elimina a Pumas en la semifinal y juega la Final contra el América.</p></li><li id="to85" style="--k:#c8202f"><span class="y">1984</span><b>Toluca y regreso a Tigres</b><p>Dos temporadas en Toluca, donde anota el único gol de cabeza de su carrera, y en 1986 el regreso a Monterrey para cerrar su etapa como futbolista.</p></li><li id="ht88" class="ht"><span class="y">1988</span><b>Medio tiempo</b><p>Deja de jugar después de trece años como profesional.</p><q>En la cancha pude haber hecho más, pero sólo queda lo que hice.</q></li></ol></div>
+    <div><h3>Segundo tiempo</h3><p>La pluma y el micrófono · 1989–hoy</p><ol class="ev"><li id="c89" style="--k:#efe6cf"><span class="y">1989</span><b>Primera columna</b><p>Envía cinco artículos a Ramón Alberto Garza. Su primera columna en El Norte, de Grupo Reforma, se publica el sábado 14 de enero, día de un Rayados-Tigres.</p><q>Ya no es el futbol en la cancha y lo que se siente jugarlo. Es lo que pienso al observarlo.</q></li><li id="r91" style="--k:#9fb0c8"><span class="y">1991</span><b>Radio y televisión</b><p>Primeros enlaces telefónicos desde Monterrey con Rafael Puente y Gerardo Peña. En 1993, tras una llamada de André Marín, llega a la televisión nacional.</p></li><li id="tv94" style="--k:#dbe3ee"><span class="y">1994</span><b>DeporTV</b><p>En abril se suma a la mesa de José Ramón Fernández y Carlos Albert, junto a Francisco Javier González, en Imevisión, que pronto sería TV Azteca. Ahí permanece diez años.</p></li><li id="tl07" style="--k:#dbe3ee"><span class="y">2007</span><b>Televisa</b><p>Llega invitado por Javier Alarcón, tras su paso por la radio en Estadio W.</p><q>Percibo el genuino intento de ejercer un periodismo deportivo con el que yo comulgo.</q></li><li id="e12" style="--k:#c9a24a"><span class="y">2012</span><b>ESPN</b><p>A finales de 2012 encuentra un nuevo espacio. Hoy participa en Futbol Picante y Equipo F.</p><q>Una ESPléNdida oportunidad que aprovecho al máximo.</q></li><li id="wc" style="--k:#ffffff"><span class="y">1994–2022</span><b>Ocho Mundiales, vistos de cerca</b><p>Sin interrupción, en las sedes donde se jugaron los partidos.</p><div class="chips"><span>Dallas 1994</span><span>París 1998</span><span>Seúl 2002</span><span>Múnich 2006</span><span>Johannesburgo 2010</span><span>Río de Janeiro 2014</span><span>Moscú 2018</span><span>Doha 2022</span></div><q>El Mundial que no jugué lo suplo como consuelo y como puedo con los que he visto de cerca.</q></li><li id="yt19" style="--k:#ffffff"><span class="y">2019</span><b>YouTube</b><p>Empieza a publicar sus análisis en video; hoy también en TikTok, Instagram, Facebook, X y Threads.</p></li><li id="lb17" style="--k:#efe6cf"><span class="y">2017–2026</span><b>Siete libros</b><p>De El ilustre pigmeo (2017) a La estrepitosa defenestración de lo impoluto (2026). En 2023 publica sus memorias, Yo Conmigo.</p><q>Aprendí a ser más feliz desde que dejé de preocuparme por mis músculos y empecé a ponerle más atención a las neuronas.</q></li><li id="hoy" style="--k:#c9a24a"><span class="y">Hoy</span><b>Sigue en la cancha, desde la cabina</b><p>Columna en Grupo Reforma, análisis en ESPN y en sus redes.</p><q>Tanto disfruto lo que hago, que dejaré de hacerlo cuando cumpla ochenta años o cuando muera, lo que suceda primero.</q></li></ol></div>
   </div>
 </div></section>
 
@@ -290,12 +294,6 @@ footer .soc a{display:inline-flex}
     <cite>Decálogo periodístico de Roberto Gómez Junco</cite>
   </blockquote></div>
 </section>
-
-<section class="band" id="redes"><div class="wrap">
-  <h2>Dónde seguirlo</h2>
-  <div class="plat" id="plat"></div>
-  <p class="small">Seguidores al 29 de noviembre de 2026.</p>
-</div></section>
 
 <section class="band dark conf" id="conferencia"><div class="wrap">
   <div>
@@ -333,24 +331,20 @@ footer .soc a{display:inline-flex}
   </ol>
 </div></section>
 
+<section class="band video"><div class="wrap">
+  <div>
+    <h2>¿Qué es el futbol?</h2>
+    <p class="lede" style="color:#c9d3e2">La pregunta que lo ha acompañado desde la cancha hasta la cabina.</p>
+  </div>
+  <div>
+    <a class="player" id="player" href="https://www.youtube.com/watch?v=3rpzIMKzwww" style="background-image:url(img/mic.webp)" aria-label="Reproducir el video ¿Qué es el futbol?"><span class="pbtn"><span></span></span></a>
+    <a class="yt" href="https://www.youtube.com/watch?v=3rpzIMKzwww">Ver en YouTube</a>
+  </div>
+</div></section>
+
 <section class="band" id="colaboraciones"><div class="wrap">
   <h2>Colaboraciones</h2>
   <p class="lede">Información para marcas, agencias y medios.</p>
-  <div class="aud">
-    <div>
-      <h3>Vistas de sus videos en 28 días, noviembre de 2026</h3>
-      <div id="views"></div>
-    </div>
-    <div>
-      <h3>Audiencia</h3>
-      <div class="gender" role="img" aria-label="94% hombres, 6% mujeres"><div style="flex:94;background:var(--bar)">94% hombres</div><div style="flex:6;background:var(--gold)"></div></div>
-      <div class="kv">
-        <p><b>35 a 44 años</b>el grupo de edad más numeroso, dentro de un núcleo de 25 a 54</p>
-        <div><p style="margin:0"><b>Principales estados</b></p><ol class="states"><li>Estado de México</li><li>Nuevo León</li><li>Jalisco</li><li>Puebla</li><li>Quintana Roo</li></ol></div>
-      </div>
-    </div>
-  </div>
-
   <div class="sub">
     <h3 style="font-size:22px">Experiencia</h3>
     <div class="cols">
@@ -393,8 +387,8 @@ footer .soc a{display:inline-flex}
 <script>
 {
 document.querySelectorAll("[data-since]").forEach(e=>{e.firstChild.nodeValue=String(new Date().getFullYear()-+e.dataset.since);});
-const books=[["El ilustre pigmeo","ilustre-pigmeo","https://a.co/d/0eRhJHYO"],["Méjico Esdrúxulo","mejico-esdrujulo","https://a.co/d/0hFHKCZM"],["Los crimencitos impunes","crimencitos-impunes","https://a.co/d/05WBd53q"],["Miradas postreras","miradas-postreras","https://a.co/d/069FaRdS"],["Yo Conmigo","yo-conmigo","https://a.co/d/08xFR4fQ"],["Andanadas pictóricas (pinceladas de Vinicio de Martín)","andanadas-pictoricas","https://a.co/d/02cJSK2c"],["La estrepitosa defenestración de lo impoluto","estrepitosa-defenestracion","https://a.co/d/0e2nL3ru"]];
-document.getElementById("books").innerHTML=books.map(b=>`<a class="book" href="${b[2]}"><img src="img/libros/${b[1]}.webp" alt="Portada de ${b[0]}" width="480" height="720" loading="lazy"><b>${b[0]}</b><span>Ver en Amazon</span></a>`).join("");
+const books=[["El ilustre pigmeo", "ilustre-pigmeo", "https://a.co/d/0eRhJHYO", 2017], ["Los crimencitos impunes", "crimencitos-impunes", "https://a.co/d/05WBd53q", 2018], ["Méjico Esdrúxulo", "mejico-esdrujulo", "https://a.co/d/0hFHKCZM", 2019], ["Miradas postreras", "miradas-postreras", "https://a.co/d/069FaRdS", 2022], ["Yo Conmigo", "yo-conmigo", "https://a.co/d/08xFR4fQ", 2023], ["Andanadas pictóricas (pinceladas de Vinicio de Martín)", "andanadas-pictoricas", "https://a.co/d/02cJSK2c", 2024], ["La estrepitosa defenestración de lo impoluto", "estrepitosa-defenestracion", "https://a.co/d/0e2nL3ru", 2026]];
+document.getElementById("books").innerHTML=books.map(b=>`<a class="book" href="${b[2]}"><img src="img/libros/${b[1]}.webp" alt="Portada de ${b[0]}" width="480" height="720" loading="lazy"><b>${b[0]}</b><span>${b[3]} · Ver en Amazon</span></a>`).join("");
 const plat=[["x","X","@rgomezjunco",1100,"1.1 M","https://x.com/rgomezjunco"],["facebook","Facebook","rgomezjunco",779,"779 K","https://www.facebook.com/rgomezjunco"],["youtube","YouTube","@rgomezjunco",247,"247 K","https://www.youtube.com/@rgomezjunco"],["tiktok","TikTok","@robertogomezjunco",195,"195 K","https://www.tiktok.com/@robertogomezjunco"],["instagram","Instagram","@robertogomezjunco",159,"159 K","https://www.instagram.com/robertogomezjunco"],["threads","Threads","@robertogomezjunco",59.2,"59.2 K","https://www.threads.net/@robertogomezjunco"],["spotify","Spotify","Podcast Diálogos sin Balón",0,"Escuchar","https://open.spotify.com/show/6sBVJliM6WbaRogFRi3ZrN"]];
 const mx=1100;
 document.getElementById("plat").innerHTML=plat.map(p=>`<a class="prow" href="${p[5]}"><div class="pname"><svg class="ico" aria-hidden="true"><use href="#i-${p[0]}"/></svg><span>${p[1]}<small>${p[2]}</small></span></div><div class="ptrack${p[3]?"":" none"}">${p[3]?`<div style="width:${(p[3]/mx*100).toFixed(1)}%"></div>`:""}</div><div class="pval${p[3]?"":" t"}">${p[4]}</div></a>`).join("");
@@ -404,6 +398,53 @@ const tr=document.getElementById("carTrack"),dots=[...document.querySelectorAll(
 const go=d=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);const n=(i+d+dots.length)%dots.length;tr.scrollTo({left:n*tr.clientWidth,behavior:"smooth"});};
 document.getElementById("carPrev").addEventListener("click",()=>go(-1));document.getElementById("carNext").addEventListener("click",()=>go(1));
 tr.addEventListener("scroll",()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);dots.forEach((d,k)=>d.classList.toggle("on",k===i));},{passive:true});
+
+const PT=document.getElementById("pitch"),TIP=document.getElementById("tip");
+const X1=y=>3+(y-1974)/(1988.6-1974)*37,X2=y=>60+(y-1989)/(2026.9-1989)*37;
+const pct=v=>v.toFixed(2)+"%";
+const clubs=[[1975.2,1977.5,"repeating-linear-gradient(90deg,#f4f4f4 0 7px,#1b1b1b 7px 10px)","Atl. Español","d76",1],[1977.5,1980.5,"#f2a900","Tigres","t77"],[1980.5,1982.6,"#2350a8","Monterrey","m80",1],[1982.6,1984.5,"repeating-linear-gradient(90deg,#d0102e 0 7px,#f4f4f4 7px 11px)","Chivas","ch83"],[1984.5,1986.1,"#c8202f","Toluca","to85",1],[1986.1,1988.4,"#f2a900","Tigres","to85"]];
+const media=[[19,1989,2026.6,"#efe6cf","Columna en Grupo Reforma","c89"],[29,1991,1994.3,"#9fb0c8","Radio","r91",1],[29,1994.3,2004,"#dbe3ee","TV Azteca","tv94"],[29,2005.5,2007,"#9fb0c8","W","tl07",1],[29,2007,2012.85,"#dbe3ee","Televisa","tl07"],[29,2012.85,2026.6,"#c9a24a","ESPN","e12"],[39,2019,2026.6,"#ffffff","YouTube y redes","yt19"]];
+const marks=[[X1,1974.35,44,"1974","La apuesta","a74"],[X1,1980.2,44,"1980","Selección","s80"],[X1,1984.5,44,"1984","Final","f84"],[X1,1976.4,54,"1976","Debut","d76"],[X1,1981.2,54,"1981","Liguilla","m80"],[X1,1985.6,54,"1985","Toluca","to85"],[X1,1977.6,64,"1977","Tigres","t77"],[X1,1983.4,64,"1983","Semifinal","ch83"],[X1,1978.6,74,"1978","Campeón","c78"],
+ [X2,1989.2,51,"1989","Columna","c89"],[X2,2007.2,51,"2007","Televisa","tl07"],[X2,1991.5,61,"1991","Radio y TV","r91"],[X2,2012.9,61,"2012","ESPN","e12"],[X2,1994.3,71,"1994","DeporTV","tv94"],[X2,2019.3,71,"2019","YouTube","yt19"],[X2,2026.5,51,"","Hoy","hoy","lft"]];
+const wcs=[[1994,"Estados Unidos","Dallas"],[1998,"Francia","París"],[2002,"Corea y Japón","Seúl"],[2006,"Alemania","Múnich"],[2010,"Sudáfrica","Johannesburgo"],[2014,"Brasil","Río de Janeiro"],[2018,"Rusia","Moscú"],[2022,"Catar","Doha"]];
+let h="";
+clubs.forEach(c=>h+=`<button type="button" class="bar${c[5]?" lo":""}" data-ref="${c[4]}" aria-label="${c[3]}" style="left:${pct(X1(c[0]))};width:${pct(X1(c[1])-X1(c[0]))};top:28%;background:${c[2]}"><em>${c[3]}</em></button>`);
+media.forEach(m=>h+=`<button type="button" class="bar${m[6]?" lo":""}" data-ref="${m[5]}" aria-label="${m[4]}" style="left:${pct(X2(m[1]))};width:${pct(X2(m[2])-X2(m[1]))};top:${m[0]}%;background:${m[3]}"><em>${m[4]}</em></button>`);
+marks.forEach(m=>h+=`<button type="button" class="mk${m[6]?" "+m[6]:""}" data-ref="${m[5]}" style="left:${pct(m[0](m[1]))};top:${m[2]}%"><i></i><span>${m[3]?`<b>${m[3]}</b>`:""}${m[4]}</span></button>`);
+h+=`<button type="button" class="mk ctr" data-ref="ht88" style="left:50%;top:50%"><i></i><span><b>1988</b>Medio tiempo</span></button>`;
+h+=`<span class="lnl" style="left:60%;top:76.5%">Mundiales</span>`;
+wcs.forEach(w=>h+=`<button type="button" class="ball" data-ref="wc" data-head="Mundial de ${w[1]} ${w[0]} · ${w[2]}" aria-label="Mundial ${w[0]}" style="left:${pct(X2(w[0]+.5))};top:81%"></button>`);
+h+=`<span class="lnl" style="left:60%;top:89.5%">Libros</span>`;
+books.forEach((b,i)=>h+=`<button type="button" class="bk" data-book="${i}" aria-label="${b[0]}, ${b[3]}" style="left:${pct(X2(b[3]+.5))};top:89.5%;background-image:url(img/libros/${b[1]}.webp)"></button>`);
+[[X1,1975],[X1,1980],[X1,1985],[X2,1990],[X2,2000],[X2,2010],[X2,2020]].forEach(t=>h+=`<span class="tick" style="left:${pct(t[0](t[1]))}">${t[1]}</span>`);
+h+=`<span class="tick" style="left:${pct(X2(2026.5))}">Hoy</span>`;
+document.getElementById("pdata").innerHTML=h;
+let cur=null,pin=false;
+const sheet=()=>matchMedia("(hover:none),(max-width:760px)").matches;
+const fill=b=>{let img="",cls="",body="";
+ if(b.dataset.book!==undefined){const k=books[+b.dataset.book];img=`img/libros/${k[1]}.webp`;cls="cover";body=`<span class="y">${k[3]}</span><b>${k[0]}</b><a class="amz" href="${k[2]}">Ver en Amazon</a>`;}
+ else{const li=document.getElementById(b.dataset.ref);img=li.dataset.img||"";body=`<span class="y">${b.dataset.head||li.querySelector(".y").textContent}</span>`+[...li.children].filter(c=>!c.classList.contains("y")).map(c=>c.outerHTML).join("");}
+ TIP.innerHTML=`<button type="button" class="x" aria-label="Cerrar">×</button>${img?`<img class="${cls}" src="${img}" alt="">`:""}<div class="tb">${body}</div>`;};
+const hide=()=>{TIP.hidden=true;if(cur)cur.classList.remove("on");cur=null;pin=false;};
+const show=(b,p)=>{if(cur)cur.classList.remove("on");cur=b;pin=!!p;b.classList.add("on");fill(b);TIP.hidden=false;
+ if(sheet()){TIP.className="tip sheet";TIP.style.left=TIP.style.top="";return;}
+ TIP.className="tip";const pr=PT.getBoundingClientRect(),br=b.getBoundingClientRect();
+ const cx=br.left+Math.min(br.width,18)/2-pr.left+(br.width>18?Math.min(br.width/2,140)-9:0),cy=br.top+br.height/2-pr.top,tw=TIP.offsetWidth,th=TIP.offsetHeight;
+ let x=cx<pr.width*.55?cx+26:cx-26-tw;x=Math.max(8,Math.min(pr.width-tw-8,x));
+ const y=Math.max(8,Math.min(pr.height-th-8,cy-60));TIP.style.left=x+"px";TIP.style.top=y+"px";};
+const tgt=e=>e.target.closest&&e.target.closest("#pdata [data-ref],#pdata [data-book]");
+PT.addEventListener("mouseover",e=>{const b=tgt(e);if(b&&!pin&&!sheet()&&b!==cur)show(b);});
+PT.addEventListener("mouseleave",()=>{if(!pin&&!sheet())hide();});
+PT.addEventListener("click",e=>{if(e.target.closest(".x")){hide();return;}const b=tgt(e);if(b){if(cur===b&&pin)hide();else show(b,true);}});
+PT.addEventListener("focusin",e=>{const b=tgt(e);if(b&&!sheet())show(b);});
+document.addEventListener("click",e=>{if(cur&&!PT.contains(e.target)&&!TIP.contains(e.target))hide();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&cur){const b=cur;hide();b.focus();}});
+const car=document.querySelector(".car");let pause=false,seen=false;
+const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+["mouseenter","focusin","touchstart"].forEach(ev=>car.addEventListener(ev,()=>pause=true,{passive:true}));
+["mouseleave","focusout"].forEach(ev=>car.addEventListener(ev,()=>pause=false));
+new IntersectionObserver(es=>{seen=es[0].isIntersecting;}).observe(car);
+if(!rm)setInterval(()=>{if(!pause&&seen&&!document.hidden)go(1);},5000);
 const pl=document.getElementById("player");
 pl.addEventListener("click",e=>{if(!/(^|\.)robertogomezjunco\.com$/.test(location.hostname))return;e.preventDefault();pl.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/3rpzIMKzwww?autoplay=1&rel=0" title="¿Qué es el futbol?" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';});
 }
