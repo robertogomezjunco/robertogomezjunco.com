@@ -13,6 +13,9 @@ const go=d=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);const n=(i+d+dots.
 document.getElementById("carPrev").addEventListener("click",()=>go(-1));document.getElementById("carNext").addEventListener("click",()=>go(1));
 tr.addEventListener("scroll",()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);dots.forEach((d,k)=>d.classList.toggle("on",k===i));},{passive:true});
 
+const MB=document.getElementById("mbtn"),MN=document.getElementById("mnav");
+MB.addEventListener("click",()=>{const o=MN.hidden;MN.hidden=!o;MB.setAttribute("aria-expanded",o);MB.setAttribute("aria-label",o?"Cerrar el menú":"Abrir el menú");});
+MN.addEventListener("click",e=>{if(e.target.closest("a")){MN.hidden=true;MB.setAttribute("aria-expanded",false);}});
 const PT=document.getElementById("pitch"),TIP=document.getElementById("tip");
 const X1=y=>3+(y-1974)/(1988.6-1974)*37,X2=y=>60+(y-1989)/(2026.9-1989)*37;
 const pct=v=>v.toFixed(2)+"%";
@@ -64,7 +67,7 @@ const AL={"eras":[{"k":"juv","n":"Infancia y juveniles","y":"1960s","c":"#7d8ea6
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const byK=Object.fromEntries(AL.items.map(i=>[i.k,i])),eraOf=Object.fromEntries(AL.eras.map(e=>[e.k,e]));
 AL.items.sort((a,b)=>(a.k==="tig19")-(b.k==="tig19"));
-const pages=[{k:"feat",n:"Destacadas",y:"1974–hoy",c:"linear-gradient(90deg,#f2a900,#2350a8,#d0102e,#c9a24a)",list:AL.feat.map(k=>byK[k])}].concat(AL.eras.map(e=>({...e,list:AL.items.filter(i=>i.e===e.k)})));
+const pages=[{k:"feat",n:"Destacadas",y:"Selección",c:"linear-gradient(90deg,#f2a900,#2350a8,#d0102e,#c9a24a)",list:AL.feat.map(k=>byK[k])}].concat(AL.eras.map(e=>({...e,list:AL.items.filter(i=>i.e===e.k)})));
 const tabs=document.getElementById("alTabs"),grid=document.getElementById("alGrid");let curL=[],curP=null;
 tabs.innerHTML=pages.map((p,i)=>`<button type="button" role="tab" data-p="${i}" aria-selected="${i===0}">${esc(p.n)}<span>${p.list.length}</span></button>`).join("");
 const rot=i=>((i*37)%7-3)*.45;
@@ -74,7 +77,7 @@ const page=i=>{const p=pages[i];curP=p;curL=p.list;[...tabs.children].forEach((b
  grid.innerHTML=p.list.map((it,j)=>{const alt=it.c||eraOf[it.e].n;return `<button type="button" class="st${it.r?" rc":""}" data-j="${j}" style="--r:${rot(j)}deg" aria-label="Ampliar: ${esc(alt)}"><span class="no">${String(j+1).padStart(2,"0")}</span><img src="img/album/t/${it.k}.webp" width="${it.w}" height="${it.h}" loading="lazy" alt="">${it.c?`<span class="cp">${esc(it.c)}</span>`:""}</button>`}).join("");};
 tabs.addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(b)page(+b.dataset.p);});
 page(0);
-document.getElementById("alSum").textContent=AL.items.length+" estampas en "+AL.eras.length+" épocas, del Asturiano a ESPN.";
+document.getElementById("alSum").textContent=AL.items.length+" estampas en "+AL.eras.length+" épocas.";
 const ALV=document.getElementById("alv");let alOpener=null;
 const alOpen=b=>{alOpener=b||null;ALV.hidden=false;document.body.style.overflow="hidden";ALV.querySelector(".alx").focus();};
 const alClose=()=>{ALV.hidden=true;document.body.style.overflow="";if(alOpener)alOpener.focus();};
