@@ -13,6 +13,8 @@ const go=d=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);const n=(i+d+dots.
 document.getElementById("carPrev").addEventListener("click",()=>go(-1));document.getElementById("carNext").addEventListener("click",()=>go(1));
 tr.addEventListener("scroll",()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);dots.forEach((d,k)=>d.classList.toggle("on",k===i));},{passive:true});
 
+const narrow=matchMedia("(max-width:760px)");
+document.querySelectorAll(".hx").forEach(d=>{if(narrow.matches)d.open=false;d.querySelector("summary").addEventListener("click",e=>{if(!narrow.matches)e.preventDefault();});});
 const MB=document.getElementById("mbtn"),MN=document.getElementById("mnav");
 MB.addEventListener("click",()=>{const o=MN.hidden;MN.hidden=!o;MB.setAttribute("aria-expanded",o);MB.setAttribute("aria-label",o?"Cerrar el menú":"Abrir el menú");});
 MN.addEventListener("click",e=>{if(e.target.closest("a")){MN.hidden=true;MB.setAttribute("aria-expanded",false);}});
