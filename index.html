@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Roberto Gómez Junco</title>
 <meta name="description" content="Exfutbolista y analista de futbol. Columnista en Grupo Reforma desde 1989 y en televisión desde 1993.">
 <meta property="og:title" content="Roberto Gómez Junco">
@@ -58,12 +60,19 @@ nav .btn{padding:8px 14px;font-size:14px;min-height:38px;gap:.28em}
 .hero h1{font-size:clamp(44px,5.8vw,88px);line-height:.96;letter-spacing:-.035em;font-weight:900;margin:0 0 22px}
 .hero .lede{color:#c9d3e2;font-size:clamp(18px,1.5vw,20px)}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 40px}
+.hero-bg img.pimg{object-position:50% 14%}
+.tlhead{color:#fff;min-height:82svh;display:flex;align-items:flex-end;padding-bottom:clamp(40px,6vw,72px)}
+.tlhead .wrap{width:100%}
+.tlhead h2{color:#fff;font-size:clamp(40px,4.6vw,66px);line-height:.98;letter-spacing:-.03em;margin:0 0 18px;max-width:min(560px,36vw)}
+.tlhead .lede{color:#c9d3e2;max-width:min(560px,36vw);margin:0}
+.tlhead .lede i{display:block;font-style:italic;color:#fff;margin-top:6px;font-size:clamp(20px,1.9vw,26px);line-height:1.3}
+.tlhead .lede small{display:block;font:600 13px/1.4 Inter,sans-serif;color:#9fb0c8;margin-top:10px;font-style:normal}
 .tl{background:var(--navy2);color:#fff}
 .tl h2{color:#fff}
 .tl .lede{color:#c9d3e2;max-width:46em}
 .tl .lede i{display:block;font-style:italic;color:#fff;margin-top:4px}
 .tl .lede small{display:block;font:600 13px/1.4 Inter,sans-serif;color:#9fb0c8;margin-top:8px;font-style:normal}
-.hint{font:500 14px/1.5 Inter,sans-serif;color:#9fb0c8;margin:18px 0 0}
+.hint{font:500 14px/1.5 Inter,sans-serif;color:#9fb0c8;margin:0}
 .pscroll{margin-top:14px}
 .pitch{position:relative;aspect-ratio:105/68;border-radius:6px;background:repeating-linear-gradient(90deg,#0f4a2c 0 7.142857%,#13552f 7.142857% 14.285714%);font-family:Inter,sans-serif;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
 .pitch>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
@@ -86,7 +95,8 @@ nav .btn{padding:8px 14px;font-size:14px;min-height:38px;gap:.28em}
 .bar:hover,.bar:focus-visible,.bar.on{outline:2px solid #fff;outline-offset:2px}
 .pitch button:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .tip{position:absolute;z-index:6;width:310px;background:#fff;color:#0b1f3a;border-radius:6px;box-shadow:0 24px 48px -12px rgba(0,0,0,.6);overflow:hidden;text-align:left}
-.tip img{display:block;width:100%;height:160px;object-fit:cover;object-position:50% 30%}
+.tip img{display:block;width:100%;height:170px;object-fit:cover;object-position:50% 25%}
+.tip img.tall{height:260px}
 .tip img.cover{height:220px;object-fit:contain;background:#eef1f5;padding:12px 0}
 .tip .tb{padding:14px 16px 16px}
 .tip .y{display:block;font:900 17px/1 Inter,sans-serif;color:#8a6a1f;margin-bottom:6px}
@@ -214,7 +224,7 @@ footer .soc{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
 footer .soc a{display:inline-flex}
 @media(max-width:980px){.books{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:900px){.conf .wrap,.contact .wrap,.two,.video .wrap,.aud{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero-bg img,.quote-bg img{width:100%;-webkit-mask-image:none;mask-image:none}.hero-bg img{object-position:30% 0}.quote-bg img{object-position:50% 0}.hero-bg::after{background:linear-gradient(0deg,rgba(8,22,41,.9),rgba(8,22,41,0) 45%)}.hero-in{padding-top:42svh}.hero-copy,.facts{width:auto;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px)}.hero-copy{background:linear-gradient(180deg,rgba(8,22,41,0),rgba(8,22,41,.8) 90px,var(--navy2) 200px);padding-top:96px}.cta{margin-bottom:28px}.facts{background:var(--navy2);-webkit-backdrop-filter:none;backdrop-filter:none}.quote{align-items:flex-end;min-height:100svh;padding-bottom:0}.quote blockquote{width:auto;margin-inline:calc(-1*max(5vw,16px));padding:110px max(5vw,16px) 48px;background:linear-gradient(180deg,rgba(230,236,243,0),rgba(230,236,243,.9) 80px,#e6ecf3 150px)}.facts{padding-left:max(5vw,16px)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0;margin-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid #2a4266}.photo img{max-width:420px}}
-@media(max-width:900px){.nw{white-space:nowrap}.hero h1{font-size:min(44px,11.6vw)}}
+@media(max-width:900px){.hero-bg img.pimg{object-position:50% 6%}.tlhead{min-height:100svh;padding-top:46svh;padding-bottom:0}.tlhead .wrap{width:auto;margin-inline:calc(-1*max(5vw,16px));padding:90px max(5vw,16px) 36px;background:linear-gradient(180deg,rgba(8,22,41,0),rgba(8,22,41,.85) 80px,var(--navy2) 170px)}.tlhead .lede,.tlhead h2{max-width:none}.nw{white-space:nowrap}.hero h1{font-size:min(44px,11.6vw)}}
 @media(max-width:760px){.halves{grid-template-columns:1fr}}
 @media(max-width:1260px){.pscroll{overflow-x:auto;margin-inline:calc(-1*max(5vw,16px));padding:4px max(5vw,16px) 12px}.pitch{min-width:1140px}.swipe{display:block}}
 @media(max-width:720px){nav a:not(.btn){display:none}nav .long{display:none}.cols{grid-template-columns:minmax(0,1fr)}.cols>div{border-right:0;margin-right:0;border-bottom:1px solid var(--rule)}.dec{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-flow:row}.books{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.book{flex:0 0 42%;scroll-snap-align:start}.prow{grid-template-columns:minmax(0,1fr) 72px;gap:6px 10px}.prow .ptrack{grid-column:1/-1;grid-row:2}}
@@ -225,7 +235,7 @@ footer .soc a{display:inline-flex}
 <nav><div class="wrap"><b>Roberto Gómez Junco</b><a href="#audiencia">Audiencia</a><a href="#linea">Trayectoria</a><a href="#libros">Libros</a><a href="#conferencia">Conferencia</a><a href="#colaboraciones">Colaboraciones</a><a class="btn" href="#contacto">Contacto<span class="long">profesional</span></a></div></nav>
 
 <header class="band hero win">
-  <div class="win-bg hero-bg" aria-hidden="true"><img src="img/estadio.webp" alt="" width="1150" height="1280" fetchpriority="high"></div>
+  <div class="win-bg hero-bg" aria-hidden="true"><img class="pimg" src="img/portada.webp" alt="" width="1100" height="1650" fetchpriority="high"></div>
   <div class="wrap hero-in">
     <div class="hero-copy">
     <h1>Roberto <span class="nw">Gómez Junco</span></h1>
@@ -256,9 +266,15 @@ footer .soc a{display:inline-flex}
   </div>
 </div></section>
 
-<section class="band tl" id="linea"><div class="wrap">
-  <h2>Noventa minutos</h2>
-  <p class="lede">Su vida profesional en dos tiempos, como la cuenta él mismo.<i>“Noventa minutos para sintetizar una vida, para comprimirla al máximo.”</i><small>Yo Conmigo, 2023</small></p>
+<header class="band win tlhead" aria-labelledby="t90">
+  <div class="win-bg hero-bg" aria-hidden="true"><img src="img/estadio.webp" alt="" width="1150" height="1280" loading="lazy"></div>
+  <div class="wrap">
+    <h2 id="t90">Noventa minutos</h2>
+    <p class="lede">Su vida profesional en dos tiempos, como la cuenta él mismo.<i>“Noventa minutos para sintetizar una vida, para comprimirla al máximo.”</i><small>Yo Conmigo, 2023</small></p>
+  </div>
+</header>
+
+<section class="band tl" id="linea" aria-label="Línea de tiempo"><div class="wrap">
   <p class="hint">Pase el cursor sobre la cancha, o tóquela en el celular, para ver cada momento.</p>
   <div class="pscroll"><div class="pitch" id="pitch" role="group" aria-label="Línea de tiempo en una cancha: primer tiempo como futbolista, de 1974 a 1988; segundo tiempo como columnista y analista, de 1989 a hoy.">
     <svg viewBox="0 0 105 68" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2" vector-effect="non-scaling-stroke">
@@ -275,7 +291,7 @@ footer .soc a{display:inline-flex}
   <p class="swipe">Deslice para recorrer la cancha →</p>
   <p class="src">Los círculos blancos marcan los ocho Mundiales que ha cubierto en sitio.<br>Fuente: Yo Conmigo (2023).</p>
   <div class="halves">
-    <div><h3>Primer tiempo</h3><p>En la cancha · 1974–1988</p><ol class="ev"><li id="a74" style="--k:#9fb0c8"><span class="y">1974</span><b>La apuesta</b><p>Al terminar la preparatoria intenta combinar estudio y futbol, y elige el futbol. La carrera de ingeniería se queda en dos o tres clases.</p><q>Es una apuesta que pocos ganan, un riesgo que miles corren.</q></li><li id="d76" style="--k:#f4f4f4"><span class="y">1976</span><b>Debut en Primera División</b><p>Con el Atlético Español, como relevo ante el León en el Estadio Azteca, dos meses después de cumplir 20 años. Semanas más tarde anota su primer gol, ante la U de Nuevo León.</p><q>Después de esos doce minutos comprendo aquello de sentirse en las nubes, o más allá.</q></li><li id="t77" style="--k:#f2a900"><span class="y">1977</span><b>Tigres</b><p>En su primer entrenamiento, el 14 de julio, un golpe de calor lo deja inconsciente y lo lleva al hospital.</p><q>Registro esa fecha como un nuevo nacimiento.</q></li><li id="c78" style="--k:#f2a900"><span class="y">1978</span><b>Campeón de liga</b><p>Abre el marcador del Clásico Regiomontano que termina 4-2 y marca el inicio del camino al título. Una lesión de rodilla en cuartos de final le impide jugar la semifinal y la final.</p></li><li id="s80" style="--k:#1f9d55" data-img="img/seleccion-1980.webp"><span class="y">1980</span><b>Selección Mexicana</b><p>Tres partidos bajo la dirección de Raúl Cárdenas y un gol a Hungría en el Estadio Azteca.</p></li><li id="m80" style="--k:#2350a8"><span class="y">1980</span><b>Monterrey</b><p>Con Héctor Hugo Eugui anota el único gol de un Monterrey-América y dos goles en el Estadio Cuauhtémoc que llevan al equipo a la Liguilla 81-82.</p></li><li id="ch83" style="--k:#d0102e"><span class="y">1983</span><b>Chivas</b><p>Llega al Guadalajara de Alberto Guerra. En la semifinal de 1983 el equipo remonta al América en el Estadio Azteca, con el gol definitivo de Sammy Rivas tras su pase.</p><q>Me estremece y deja en mi memoria una marca indeleble el multitudinario ¡“Chivas, Chivas”! en el Coloso de Santa Úrsula.</q></li><li id="f84" style="--k:#d0102e"><span class="y">1984</span><b>La Final ante el América</b><p>Abre la serie de penales que elimina a Pumas en la semifinal y juega la Final contra el América.</p></li><li id="to85" style="--k:#c8202f"><span class="y">1984</span><b>Toluca y regreso a Tigres</b><p>Dos temporadas en Toluca, donde anota el único gol de cabeza de su carrera, y en 1986 el regreso a Monterrey para cerrar su etapa como futbolista.</p></li><li id="ht88" class="ht"><span class="y">1988</span><b>Medio tiempo</b><p>Deja de jugar después de trece años como profesional.</p><q>En la cancha pude haber hecho más, pero sólo queda lo que hice.</q></li></ol></div>
+    <div><h3>Primer tiempo</h3><p>En la cancha · 1974–1988</p><ol class="ev"><li id="a74" style="--k:#9fb0c8"><span class="y">1974</span><b>La apuesta</b><p>Al terminar la preparatoria intenta combinar estudio y futbol, y elige el futbol. La carrera de ingeniería se queda en dos o tres clases.</p><q>Es una apuesta que pocos ganan, un riesgo que miles corren.</q></li><li id="d76" style="--k:#f4f4f4"><span class="y">1976</span><b>Debut en Primera División</b><p>Con el Atlético Español, como relevo ante el León en el Estadio Azteca, dos meses después de cumplir 20 años. Semanas más tarde anota su primer gol, ante la U de Nuevo León.</p><q>Después de esos doce minutos comprendo aquello de sentirse en las nubes, o más allá.</q></li><li id="t77" style="--k:#f2a900"><span class="y">1977</span><b>Tigres</b><p>En su primer entrenamiento, el 14 de julio, un golpe de calor lo deja inconsciente y lo lleva al hospital.</p><q>Registro esa fecha como un nuevo nacimiento.</q></li><li id="c78" style="--k:#f2a900"><span class="y">1978</span><b>Campeón de liga</b><p>Abre el marcador del Clásico Regiomontano que termina 4-2 y marca el inicio del camino al título. Una lesión de rodilla en cuartos de final le impide jugar la semifinal y la final.</p></li><li id="s80" style="--k:#1f9d55" data-img="img/seleccion-1980.webp" data-pos="50% 4%" data-tall="1"><span class="y">1980</span><b>Selección Mexicana</b><p>Tres partidos bajo la dirección de Raúl Cárdenas y un gol a Hungría en el Estadio Azteca.</p></li><li id="m80" style="--k:#2350a8"><span class="y">1980</span><b>Monterrey</b><p>Con Héctor Hugo Eugui anota el único gol de un Monterrey-América y dos goles en el Estadio Cuauhtémoc que llevan al equipo a la Liguilla 81-82.</p></li><li id="ch83" style="--k:#d0102e"><span class="y">1983</span><b>Chivas</b><p>Llega al Guadalajara de Alberto Guerra. En la semifinal de 1983 el equipo remonta al América en el Estadio Azteca, con el gol definitivo de Sammy Rivas tras su pase.</p><q>Me estremece y deja en mi memoria una marca indeleble el multitudinario ¡“Chivas, Chivas”! en el Coloso de Santa Úrsula.</q></li><li id="f84" style="--k:#d0102e"><span class="y">1984</span><b>La Final ante el América</b><p>Abre la serie de penales que elimina a Pumas en la semifinal y juega la Final contra el América.</p></li><li id="to85" style="--k:#c8202f"><span class="y">1984</span><b>Toluca y regreso a Tigres</b><p>Dos temporadas en Toluca, donde anota el único gol de cabeza de su carrera, y en 1986 el regreso a Monterrey para cerrar su etapa como futbolista.</p></li><li id="ht88" class="ht"><span class="y">1988</span><b>Medio tiempo</b><p>Deja de jugar después de trece años como profesional.</p><q>En la cancha pude haber hecho más, pero sólo queda lo que hice.</q></li></ol></div>
     <div><h3>Segundo tiempo</h3><p>La pluma y el micrófono · 1989–hoy</p><ol class="ev"><li id="c89" style="--k:#efe6cf"><span class="y">1989</span><b>Primera columna</b><p>Envía cinco artículos a Ramón Alberto Garza. Su primera columna en El Norte, de Grupo Reforma, se publica el sábado 14 de enero, día de un Rayados-Tigres.</p><q>Ya no es el futbol en la cancha y lo que se siente jugarlo. Es lo que pienso al observarlo.</q></li><li id="r91" style="--k:#9fb0c8"><span class="y">1991</span><b>Radio y televisión</b><p>Primeros enlaces telefónicos desde Monterrey con Rafael Puente y Gerardo Peña. En 1993, tras una llamada de André Marín, llega a la televisión nacional.</p></li><li id="tv94" style="--k:#dbe3ee"><span class="y">1994</span><b>DeporTV</b><p>En abril se suma a la mesa de José Ramón Fernández y Carlos Albert, junto a Francisco Javier González, en Imevisión, que pronto sería TV Azteca. Ahí permanece diez años.</p></li><li id="tl07" style="--k:#dbe3ee"><span class="y">2007</span><b>Televisa</b><p>Llega invitado por Javier Alarcón, tras su paso por la radio en Estadio W.</p><q>Percibo el genuino intento de ejercer un periodismo deportivo con el que yo comulgo.</q></li><li id="e12" style="--k:#c9a24a"><span class="y">2012</span><b>ESPN</b><p>A finales de 2012 encuentra un nuevo espacio. Hoy participa en Futbol Picante y Equipo F.</p><q>Una ESPléNdida oportunidad que aprovecho al máximo.</q></li><li id="wc" style="--k:#ffffff"><span class="y">1994–2022</span><b>Ocho Mundiales, vistos de cerca</b><p>Sin interrupción, en las sedes donde se jugaron los partidos.</p><div class="chips"><span>Dallas 1994</span><span>París 1998</span><span>Seúl 2002</span><span>Múnich 2006</span><span>Johannesburgo 2010</span><span>Río de Janeiro 2014</span><span>Moscú 2018</span><span>Doha 2022</span></div><q>El Mundial que no jugué lo suplo como consuelo y como puedo con los que he visto de cerca.</q></li><li id="yt19" style="--k:#ffffff"><span class="y">2019</span><b>YouTube</b><p>Empieza a publicar sus análisis en video; hoy también en TikTok, Instagram, Facebook, X y Threads.</p></li><li id="lb17" style="--k:#efe6cf"><span class="y">2017–2026</span><b>Siete libros</b><p>De El ilustre pigmeo (2017) a La estrepitosa defenestración de lo impoluto (2026). En 2023 publica sus memorias, Yo Conmigo.</p><q>Aprendí a ser más feliz desde que dejé de preocuparme por mis músculos y empecé a ponerle más atención a las neuronas.</q></li><li id="hoy" style="--k:#c9a24a"><span class="y">Hoy</span><b>Sigue en la cancha, desde la cabina</b><p>Columna en Grupo Reforma, análisis en ESPN y en sus redes.</p><q>Tanto disfruto lo que hago, que dejaré de hacerlo cuando cumpla ochenta años o cuando muera, lo que suceda primero.</q></li></ol></div>
   </div>
 </div></section>
@@ -346,15 +362,6 @@ footer .soc a{display:inline-flex}
   <h2>Colaboraciones</h2>
   <p class="lede">Información para marcas, agencias y medios.</p>
   <div class="sub">
-    <h3 style="font-size:22px">Experiencia</h3>
-    <div class="cols">
-      <div><h3>Campaña anual</h3><p>Colaboración de un año con una marca global de consumo masivo, con activaciones especiales durante torneos internacionales.</p></div>
-      <div><h3>Mundial 2026</h3><p>Analista de futbol de un medio digital nacional, con segmentos casi diarios durante todo el torneo.</p></div>
-      <div><h3>Empresas</h3><p>Conferencias para empresas de la industria mexicana, ante directivos y clientes.</p></div>
-    </div>
-  </div>
-
-  <div class="sub">
     <h3 style="font-size:22px">Formatos de colaboración</h3>
     <div class="cols">
       <div><h3>Secciones patrocinadas</h3><p>Una marca acompaña una sección recurrente, como Pronósticos de la jornada, Análisis del partido o Jugador de la semana.</p></div>
@@ -384,70 +391,6 @@ footer .soc a{display:inline-flex}
   <span class="soc"><a href="https://x.com/rgomezjunco" aria-label="X" title="X"><svg class="ico"><use href="#i-x"/></svg></a><a href="https://www.facebook.com/rgomezjunco" aria-label="Facebook" title="Facebook"><svg class="ico"><use href="#i-facebook"/></svg></a><a href="https://www.youtube.com/@rgomezjunco" aria-label="YouTube" title="YouTube"><svg class="ico"><use href="#i-youtube"/></svg></a><a href="https://www.tiktok.com/@robertogomezjunco" aria-label="TikTok" title="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a><a href="https://www.instagram.com/robertogomezjunco" aria-label="Instagram" title="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a><a href="https://www.threads.net/@robertogomezjunco" aria-label="Threads" title="Threads"><svg class="ico"><use href="#i-threads"/></svg></a><a href="https://open.spotify.com/show/6sBVJliM6WbaRogFRi3ZrN" aria-label="Spotify" title="Spotify"><svg class="ico"><use href="#i-spotify"/></svg></a><a href="https://www.amazon.com.mx/stores/Roberto-G%C3%B3mez-Junco/author/B076CZGC1V">Amazon</a></span>
 </div></footer>
 
-<script>
-{
-document.querySelectorAll("[data-since]").forEach(e=>{e.firstChild.nodeValue=String(new Date().getFullYear()-+e.dataset.since);});
-const books=[["El ilustre pigmeo", "ilustre-pigmeo", "https://a.co/d/0eRhJHYO", 2017], ["Los crimencitos impunes", "crimencitos-impunes", "https://a.co/d/05WBd53q", 2018], ["Méjico Esdrúxulo", "mejico-esdrujulo", "https://a.co/d/0hFHKCZM", 2019], ["Miradas postreras", "miradas-postreras", "https://a.co/d/069FaRdS", 2022], ["Yo Conmigo", "yo-conmigo", "https://a.co/d/08xFR4fQ", 2023], ["Andanadas pictóricas (pinceladas de Vinicio de Martín)", "andanadas-pictoricas", "https://a.co/d/02cJSK2c", 2024], ["La estrepitosa defenestración de lo impoluto", "estrepitosa-defenestracion", "https://a.co/d/0e2nL3ru", 2026]];
-document.getElementById("books").innerHTML=books.map(b=>`<a class="book" href="${b[2]}"><img src="img/libros/${b[1]}.webp" alt="Portada de ${b[0]}" width="480" height="720" loading="lazy"><b>${b[0]}</b><span>${b[3]} · Ver en Amazon</span></a>`).join("");
-const plat=[["x","X","@rgomezjunco",1100,"1.1 M","https://x.com/rgomezjunco"],["facebook","Facebook","rgomezjunco",779,"779 K","https://www.facebook.com/rgomezjunco"],["youtube","YouTube","@rgomezjunco",247,"247 K","https://www.youtube.com/@rgomezjunco"],["tiktok","TikTok","@robertogomezjunco",195,"195 K","https://www.tiktok.com/@robertogomezjunco"],["instagram","Instagram","@robertogomezjunco",159,"159 K","https://www.instagram.com/robertogomezjunco"],["threads","Threads","@robertogomezjunco",59.2,"59.2 K","https://www.threads.net/@robertogomezjunco"],["spotify","Spotify","Podcast Diálogos sin Balón",0,"Escuchar","https://open.spotify.com/show/6sBVJliM6WbaRogFRi3ZrN"]];
-const mx=1100;
-document.getElementById("plat").innerHTML=plat.map(p=>`<a class="prow" href="${p[5]}"><div class="pname"><svg class="ico" aria-hidden="true"><use href="#i-${p[0]}"/></svg><span>${p[1]}<small>${p[2]}</small></span></div><div class="ptrack${p[3]?"":" none"}">${p[3]?`<div style="width:${(p[3]/mx*100).toFixed(1)}%"></div>`:""}</div><div class="pval${p[3]?"":" t"}">${p[4]}</div></a>`).join("");
-const v=[["Facebook",6.1,"6.1 M"],["YouTube",1.9,"1.9 M"],["TikTok",0.98,"977 K"],["Instagram",0.59,"590 K"]];
-document.getElementById("views").innerHTML=v.map(d=>`<div class="vrow"><span>${d[0]}</span><div class="ptrack"><div style="width:${(d[1]/6.1*100).toFixed(1)}%"></div></div><b>${d[2]}</b></div>`).join("");
-const tr=document.getElementById("carTrack"),dots=[...document.querySelectorAll("#carDots i")];
-const go=d=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);const n=(i+d+dots.length)%dots.length;tr.scrollTo({left:n*tr.clientWidth,behavior:"smooth"});};
-document.getElementById("carPrev").addEventListener("click",()=>go(-1));document.getElementById("carNext").addEventListener("click",()=>go(1));
-tr.addEventListener("scroll",()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);dots.forEach((d,k)=>d.classList.toggle("on",k===i));},{passive:true});
-
-const PT=document.getElementById("pitch"),TIP=document.getElementById("tip");
-const X1=y=>3+(y-1974)/(1988.6-1974)*37,X2=y=>60+(y-1989)/(2026.9-1989)*37;
-const pct=v=>v.toFixed(2)+"%";
-const clubs=[[1975.2,1977.5,"repeating-linear-gradient(90deg,#f4f4f4 0 7px,#1b1b1b 7px 10px)","Atl. Español","d76",1],[1977.5,1980.5,"#f2a900","Tigres","t77"],[1980.5,1982.6,"#2350a8","Monterrey","m80",1],[1982.6,1984.5,"repeating-linear-gradient(90deg,#d0102e 0 7px,#f4f4f4 7px 11px)","Chivas","ch83"],[1984.5,1986.1,"#c8202f","Toluca","to85",1],[1986.1,1988.4,"#f2a900","Tigres","to85"]];
-const media=[[19,1989,2026.6,"#efe6cf","Columna en Grupo Reforma","c89"],[29,1991,1994.3,"#9fb0c8","Radio","r91",1],[29,1994.3,2004,"#dbe3ee","TV Azteca","tv94"],[29,2005.5,2007,"#9fb0c8","W","tl07",1],[29,2007,2012.85,"#dbe3ee","Televisa","tl07"],[29,2012.85,2026.6,"#c9a24a","ESPN","e12"],[39,2019,2026.6,"#ffffff","YouTube y redes","yt19"]];
-const marks=[[X1,1974.35,44,"1974","La apuesta","a74"],[X1,1980.2,44,"1980","Selección","s80"],[X1,1984.5,44,"1984","Final","f84"],[X1,1976.4,54,"1976","Debut","d76"],[X1,1981.2,54,"1981","Liguilla","m80"],[X1,1985.6,54,"1985","Toluca","to85"],[X1,1977.6,64,"1977","Tigres","t77"],[X1,1983.4,64,"1983","Semifinal","ch83"],[X1,1978.6,74,"1978","Campeón","c78"],
- [X2,1989.2,51,"1989","Columna","c89"],[X2,2007.2,51,"2007","Televisa","tl07"],[X2,1991.5,61,"1991","Radio y TV","r91"],[X2,2012.9,61,"2012","ESPN","e12"],[X2,1994.3,71,"1994","DeporTV","tv94"],[X2,2019.3,71,"2019","YouTube","yt19"],[X2,2026.5,51,"","Hoy","hoy","lft"]];
-const wcs=[[1994,"Estados Unidos","Dallas"],[1998,"Francia","París"],[2002,"Corea y Japón","Seúl"],[2006,"Alemania","Múnich"],[2010,"Sudáfrica","Johannesburgo"],[2014,"Brasil","Río de Janeiro"],[2018,"Rusia","Moscú"],[2022,"Catar","Doha"]];
-let h="";
-clubs.forEach(c=>h+=`<button type="button" class="bar${c[5]?" lo":""}" data-ref="${c[4]}" aria-label="${c[3]}" style="left:${pct(X1(c[0]))};width:${pct(X1(c[1])-X1(c[0]))};top:28%;background:${c[2]}"><em>${c[3]}</em></button>`);
-media.forEach(m=>h+=`<button type="button" class="bar${m[6]?" lo":""}" data-ref="${m[5]}" aria-label="${m[4]}" style="left:${pct(X2(m[1]))};width:${pct(X2(m[2])-X2(m[1]))};top:${m[0]}%;background:${m[3]}"><em>${m[4]}</em></button>`);
-marks.forEach(m=>h+=`<button type="button" class="mk${m[6]?" "+m[6]:""}" data-ref="${m[5]}" style="left:${pct(m[0](m[1]))};top:${m[2]}%"><i></i><span>${m[3]?`<b>${m[3]}</b>`:""}${m[4]}</span></button>`);
-h+=`<button type="button" class="mk ctr" data-ref="ht88" style="left:50%;top:50%"><i></i><span><b>1988</b>Medio tiempo</span></button>`;
-h+=`<span class="lnl" style="left:60%;top:76.5%">Mundiales</span>`;
-wcs.forEach(w=>h+=`<button type="button" class="ball" data-ref="wc" data-head="Mundial de ${w[1]} ${w[0]} · ${w[2]}" aria-label="Mundial ${w[0]}" style="left:${pct(X2(w[0]+.5))};top:81%"></button>`);
-h+=`<span class="lnl" style="left:60%;top:89.5%">Libros</span>`;
-books.forEach((b,i)=>h+=`<button type="button" class="bk" data-book="${i}" aria-label="${b[0]}, ${b[3]}" style="left:${pct(X2(b[3]+.5))};top:89.5%;background-image:url(img/libros/${b[1]}.webp)"></button>`);
-[[X1,1975],[X1,1980],[X1,1985],[X2,1990],[X2,2000],[X2,2010],[X2,2020]].forEach(t=>h+=`<span class="tick" style="left:${pct(t[0](t[1]))}">${t[1]}</span>`);
-h+=`<span class="tick" style="left:${pct(X2(2026.5))}">Hoy</span>`;
-document.getElementById("pdata").innerHTML=h;
-let cur=null,pin=false;
-const sheet=()=>matchMedia("(hover:none),(max-width:760px)").matches;
-const fill=b=>{let img="",cls="",body="";
- if(b.dataset.book!==undefined){const k=books[+b.dataset.book];img=`img/libros/${k[1]}.webp`;cls="cover";body=`<span class="y">${k[3]}</span><b>${k[0]}</b><a class="amz" href="${k[2]}">Ver en Amazon</a>`;}
- else{const li=document.getElementById(b.dataset.ref);img=li.dataset.img||"";body=`<span class="y">${b.dataset.head||li.querySelector(".y").textContent}</span>`+[...li.children].filter(c=>!c.classList.contains("y")).map(c=>c.outerHTML).join("");}
- TIP.innerHTML=`<button type="button" class="x" aria-label="Cerrar">×</button>${img?`<img class="${cls}" src="${img}" alt="">`:""}<div class="tb">${body}</div>`;};
-const hide=()=>{TIP.hidden=true;if(cur)cur.classList.remove("on");cur=null;pin=false;};
-const show=(b,p)=>{if(cur)cur.classList.remove("on");cur=b;pin=!!p;b.classList.add("on");fill(b);TIP.hidden=false;
- if(sheet()){TIP.className="tip sheet";TIP.style.left=TIP.style.top="";return;}
- TIP.className="tip";const pr=PT.getBoundingClientRect(),br=b.getBoundingClientRect();
- const cx=br.left+Math.min(br.width,18)/2-pr.left+(br.width>18?Math.min(br.width/2,140)-9:0),cy=br.top+br.height/2-pr.top,tw=TIP.offsetWidth,th=TIP.offsetHeight;
- let x=cx<pr.width*.55?cx+26:cx-26-tw;x=Math.max(8,Math.min(pr.width-tw-8,x));
- const y=Math.max(8,Math.min(pr.height-th-8,cy-60));TIP.style.left=x+"px";TIP.style.top=y+"px";};
-const tgt=e=>e.target.closest&&e.target.closest("#pdata [data-ref],#pdata [data-book]");
-PT.addEventListener("mouseover",e=>{const b=tgt(e);if(b&&!pin&&!sheet()&&b!==cur)show(b);});
-PT.addEventListener("mouseleave",()=>{if(!pin&&!sheet())hide();});
-PT.addEventListener("click",e=>{if(e.target.closest(".x")){hide();return;}const b=tgt(e);if(b){if(cur===b&&pin)hide();else show(b,true);}});
-PT.addEventListener("focusin",e=>{const b=tgt(e);if(b&&!sheet())show(b);});
-document.addEventListener("click",e=>{if(cur&&!PT.contains(e.target)&&!TIP.contains(e.target))hide();});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&cur){const b=cur;hide();b.focus();}});
-const car=document.querySelector(".car");let pause=false,seen=false;
-const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
-["mouseenter","focusin","touchstart"].forEach(ev=>car.addEventListener(ev,()=>pause=true,{passive:true}));
-["mouseleave","focusout"].forEach(ev=>car.addEventListener(ev,()=>pause=false));
-new IntersectionObserver(es=>{seen=es[0].isIntersecting;}).observe(car);
-if(!rm)setInterval(()=>{if(!pause&&seen&&!document.hidden)go(1);},5000);
-const pl=document.getElementById("player");
-pl.addEventListener("click",e=>{if(!/(^|\.)robertogomezjunco\.com$/.test(location.hostname))return;e.preventDefault();pl.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/3rpzIMKzwww?autoplay=1&rel=0" title="¿Qué es el futbol?" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';});
-}
-</script>
+<script src="js/site.js" defer></script>
 </body>
 </html>
