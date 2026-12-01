@@ -16,14 +16,14 @@ tr.addEventListener("scroll",()=>{const i=Math.round(tr.scrollLeft/tr.clientWidt
 const PT=document.getElementById("pitch"),TIP=document.getElementById("tip");
 const X1=y=>3+(y-1974)/(1988.6-1974)*37,X2=y=>60+(y-1989)/(2026.9-1989)*37;
 const pct=v=>v.toFixed(2)+"%";
-const clubs=[[1975.2,1977.5,"repeating-linear-gradient(90deg,#f4f4f4 0 7px,#1b1b1b 7px 10px)","Atl. Español","d76",1],[1977.5,1980.5,"#f2a900","Tigres","t77"],[1980.5,1982.6,"#2350a8","Monterrey","m80",1],[1982.6,1984.5,"repeating-linear-gradient(90deg,#d0102e 0 7px,#f4f4f4 7px 11px)","Chivas","ch83"],[1984.5,1986.1,"#c8202f","Toluca","to85",1],[1986.1,1988.4,"#f2a900","Tigres","to85"]];
-const media=[[19,1989,2026.6,"#efe6cf","Columna en Grupo Reforma","c89"],[29,1991,1994.3,"#9fb0c8","Radio","r91",1],[29,1994.3,2004,"#dbe3ee","TV Azteca","tv94"],[29,2005.5,2007,"#9fb0c8","W","tl07",1],[29,2007,2012.85,"#dbe3ee","Televisa","tl07"],[29,2012.85,2026.6,"#c9a24a","ESPN","e12"],[39,2019,2026.6,"#ffffff","YouTube y redes","yt19"]];
-const marks=[[X1,1974.35,44,"1974","La apuesta","a74"],[X1,1980.2,44,"1980","Selección","s80"],[X1,1984.5,44,"1984","Final","f84"],[X1,1976.4,54,"1976","Debut","d76"],[X1,1981.2,54,"1981","Liguilla","m80"],[X1,1985.6,54,"1985","Toluca","to85"],[X1,1977.6,64,"1977","Tigres","t77"],[X1,1983.4,64,"1983","Semifinal","ch83"],[X1,1978.6,74,"1978","Campeón","c78"],
+const clubs=[[1975.2,1977.5,"repeating-linear-gradient(90deg,#f4f4f4 0 7px,#1b1b1b 7px 10px)","Atl. Español","d76",1,"Atlético Español","1975–1977"],[1977.5,1980.5,"#f2a900","Tigres","c78",0,"Tigres UANL","1977–1980"],[1980.5,1982.6,"#2350a8","Monterrey","m80",1,"Monterrey","1980–1982"],[1982.6,1984.5,"repeating-linear-gradient(90deg,#d0102e 0 7px,#f4f4f4 7px 11px)","Chivas","ch83",0,"Guadalajara","1982–1984"],[1984.5,1986,"#c8202f","Toluca","to85",1,"Toluca","1984–1985"],[1986,1988.4,"#f2a900","Tigres","tg86",0,"Tigres UANL","1986–1988"]];
+const media=[[19,1989,2026.6,"#efe6cf","Columna en Grupo Reforma","Columna en Grupo Reforma|1989–hoy","c89"],[29,1991,1994.3,"#9fb0c8","Radio","Radio|1991–1994","r91",1],[29,1994.3,2004,"#dbe3ee","TV Azteca","TV Azteca|1994–2004","tv94"],[29,2005.5,2007,"#9fb0c8","W","Estadio W|2005–2007","tl07",1],[29,2007,2012.85,"#dbe3ee","Televisa","Televisa|2007–2012","tl07"],[29,2012.85,2026.6,"#c9a24a","ESPN","ESPN|2012–hoy","e12"],[39,2019,2026.6,"#ffffff","YouTube y redes","YouTube y redes|2019–hoy","yt19"]];
+const marks=[[X1,1974.35,44,"1974","La apuesta","a74"],[X1,1980.2,44,"1980","Selección","s80"],[X1,1984.5,44,"1984","Final","f84"],[X1,1976.4,54,"1976","Debut","d76"],[X1,1981.2,54,"1981","Liguilla","m80"],[X1,1985.6,54,"1985","Toluca","to85"],[X1,1977.6,64,"1977","Tigres","t77"],[X1,1983.4,64,"1983","Semifinal","ch83"],[X1,1978.6,74,"1978","Campeón","c78"],[X1,1986.6,74,"1986","Regreso","tg86"],
  [X2,1989.2,51,"1989","Columna","c89"],[X2,2007.2,51,"2007","Televisa","tl07"],[X2,1991.5,61,"1991","Radio y TV","r91"],[X2,2012.9,61,"2012","ESPN","e12"],[X2,1994.3,71,"1994","DeporTV","tv94"],[X2,2019.3,71,"2019","YouTube","yt19"],[X2,2026.5,51,"","Hoy","hoy","lft"]];
 const wcs=[[1994,"Estados Unidos","Dallas"],[1998,"Francia","París"],[2002,"Corea y Japón","Seúl"],[2006,"Alemania","Múnich"],[2010,"Sudáfrica","Johannesburgo"],[2014,"Brasil","Río de Janeiro"],[2018,"Rusia","Moscú"],[2022,"Catar","Doha"]];
 let h="";
-clubs.forEach(c=>h+=`<button type="button" class="bar${c[5]?" lo":""}" data-ref="${c[4]}" aria-label="${c[3]}" style="left:${pct(X1(c[0]))};width:${pct(X1(c[1])-X1(c[0]))};top:28%;background:${c[2]}"><em>${c[3]}</em></button>`);
-media.forEach(m=>h+=`<button type="button" class="bar${m[6]?" lo":""}" data-ref="${m[5]}" aria-label="${m[4]}" style="left:${pct(X2(m[1]))};width:${pct(X2(m[2])-X2(m[1]))};top:${m[0]}%;background:${m[3]}"><em>${m[4]}</em></button>`);
+clubs.forEach(c=>h+=`<button type="button" class="bar${c[5]?" lo":""}" data-ref="${c[4]}" data-name="${c[6]}" data-head="${c[7]}" aria-label="${c[6]}, ${c[7]}" style="left:${pct(X1(c[0]))};width:${pct(X1(c[1])-X1(c[0]))};top:28%;background:${c[2]}"><em>${c[3]}</em></button>`);
+media.forEach(m=>h+=`<button type="button" class="bar${m[7]?" lo":""}" data-ref="${m[6]}" data-name="${m[5].split("|")[0]}" data-head="${m[5].split("|")[1]}" aria-label="${m[5].replace("|",", ")}" style="left:${pct(X2(m[1]))};width:${pct(X2(m[2])-X2(m[1]))};top:${m[0]}%;background:${m[3]}"><em>${m[4]}</em></button>`);
 marks.forEach(m=>h+=`<button type="button" class="mk${m[6]?" "+m[6]:""}" data-ref="${m[5]}" style="left:${pct(m[0](m[1]))};top:${m[2]}%"><i></i><span>${m[3]?`<b>${m[3]}</b>`:""}${m[4]}</span></button>`);
 h+=`<button type="button" class="mk ctr" data-ref="ht88" style="left:50%;top:50%"><i></i><span><b>1988</b>Medio tiempo</span></button>`;
 h+=`<span class="lnl" style="left:60%;top:76.5%">Mundiales</span>`;
@@ -37,7 +37,7 @@ let cur=null,pin=false;
 const sheet=()=>matchMedia("(hover:none),(max-width:760px)").matches;
 const fill=b=>{let img="",cls="",body="";TIP.dataset.pos="";
  if(b.dataset.book!==undefined){const k=books[+b.dataset.book];img=`img/libros/${k[1]}.webp`;cls="cover";body=`<span class="y">${k[3]}</span><b>${k[0]}</b><a class="amz" href="${k[2]}">Ver en Amazon</a>`;}
- else{const li=document.getElementById(b.dataset.ref);img=li.dataset.img||"";cls=li.dataset.clip?"clip":(li.dataset.tall?"tall":"");TIP.dataset.pos=li.dataset.pos||"";body=`<span class="y">${b.dataset.head||li.querySelector(".y").textContent}</span>`+[...li.children].filter(c=>!c.classList.contains("y")).map(c=>c.outerHTML).join("");}
+ else{const li=document.getElementById(b.dataset.ref);img=li.dataset.img||"";cls=li.dataset.clip?"clip":(li.dataset.tall?"tall":"");TIP.dataset.pos=li.dataset.pos||"";body=`<span class="y">${b.dataset.head||li.querySelector(".y").textContent}</span>`+(b.dataset.name?`<b>${b.dataset.name}</b>`:"")+[...li.children].filter(c=>!c.classList.contains("y")&&!(b.dataset.name&&c.tagName==="B")).map(c=>c.outerHTML).join("");}
  TIP.innerHTML=`<button type="button" class="x" aria-label="Cerrar">×</button>${img?`<img class="${cls}" src="${img}" alt=""${TIP.dataset.pos?` style="object-position:${TIP.dataset.pos}"`:""}>`:""}<div class="tb">${body}</div>`;};
 const hide=()=>{TIP.hidden=true;if(cur)cur.classList.remove("on");cur=null;pin=false;};
 const show=(b,p)=>{if(cur)cur.classList.remove("on");cur=b;pin=!!p;b.classList.add("on");fill(b);TIP.hidden=false;
@@ -49,7 +49,7 @@ const show=(b,p)=>{if(cur)cur.classList.remove("on");cur=b;pin=!!p;b.classList.a
 const tgt=e=>e.target.closest&&e.target.closest("#pdata [data-ref],#pdata [data-book]");
 PT.addEventListener("mouseover",e=>{const b=tgt(e);if(b&&!pin&&!sheet()&&b!==cur)show(b);});
 PT.addEventListener("mouseleave",()=>{if(!pin&&!sheet())hide();});
-PT.addEventListener("click",e=>{if(e.target.closest(".x")){hide();return;}const b=tgt(e);if(b){if(cur===b&&pin)hide();else show(b,true);}});
+PT.addEventListener("click",e=>{if(e.target.closest(".x")){hide();return;}const b=tgt(e);if(b){if(cur===b&&pin)hide();else show(b,true);}else if(cur&&!TIP.contains(e.target))hide();});
 PT.addEventListener("focusin",e=>{const b=tgt(e);if(b&&!sheet())show(b);});
 document.addEventListener("click",e=>{if(cur&&!PT.contains(e.target)&&!TIP.contains(e.target))hide();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&cur){const b=cur;hide();b.focus();}});
@@ -63,6 +63,7 @@ const AL={"eras":[{"k":"juv","n":"Infancia y juveniles","y":"1960s","c":"#7d8ea6
 
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const byK=Object.fromEntries(AL.items.map(i=>[i.k,i])),eraOf=Object.fromEntries(AL.eras.map(e=>[e.k,e]));
+AL.items.sort((a,b)=>(a.k==="tig19")-(b.k==="tig19"));
 const pages=[{k:"feat",n:"Destacadas",y:"1974–hoy",c:"linear-gradient(90deg,#f2a900,#2350a8,#d0102e,#c9a24a)",list:AL.feat.map(k=>byK[k])}].concat(AL.eras.map(e=>({...e,list:AL.items.filter(i=>i.e===e.k)})));
 const tabs=document.getElementById("alTabs"),grid=document.getElementById("alGrid");let curL=[],curP=null;
 tabs.innerHTML=pages.map((p,i)=>`<button type="button" role="tab" data-p="${i}" aria-selected="${i===0}">${esc(p.n)}<span>${p.list.length}</span></button>`).join("");
@@ -73,11 +74,20 @@ const page=i=>{const p=pages[i];curP=p;curL=p.list;[...tabs.children].forEach((b
  grid.innerHTML=p.list.map((it,j)=>{const alt=it.c||eraOf[it.e].n;return `<button type="button" class="st${it.r?" rc":""}" data-j="${j}" style="--r:${rot(j)}deg" aria-label="Ampliar: ${esc(alt)}"><span class="no">${String(j+1).padStart(2,"0")}</span><img src="img/album/t/${it.k}.webp" width="${it.w}" height="${it.h}" loading="lazy" alt="">${it.c?`<span class="cp">${esc(it.c)}</span>`:""}</button>`}).join("");};
 tabs.addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(b)page(+b.dataset.p);});
 page(0);
+document.getElementById("alSum").textContent=AL.items.length+" estampas en "+AL.eras.length+" épocas, del Asturiano a ESPN.";
+const ALV=document.getElementById("alv");let alOpener=null;
+const alOpen=b=>{alOpener=b||null;ALV.hidden=false;document.body.style.overflow="hidden";ALV.querySelector(".alx").focus();};
+const alClose=()=>{ALV.hidden=true;document.body.style.overflow="";if(alOpener)alOpener.focus();};
+document.querySelectorAll("[data-alopen]").forEach(b=>b.addEventListener("click",()=>alOpen(b)));
+document.querySelectorAll('a[href="#album"]').forEach(a=>a.addEventListener("click",e=>{e.preventDefault();alOpen(a);}));
+ALV.querySelector(".alx").addEventListener("click",alClose);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!ALV.hidden&&LB.hidden)alClose();});
+if(location.hash==="#album")alOpen();
 const LB=document.getElementById("lb"),LI=document.getElementById("lbImg"),LC=document.getElementById("lbCap");let lj=0,opener=null;
 const lbShow=j=>{lj=(j+curL.length)%curL.length;const it=curL[lj],e=eraOf[it.e];LI.src=`img/album/${it.k}.webp`;LI.alt=it.c||e.n;
  LC.innerHTML=`<b>${esc(e.n)} · ${esc(e.y)} · ${lj+1} de ${curL.length}</b>${esc(it.c||"")}`;};
 const lbOpen=(j,b)=>{opener=b;lbShow(j);LB.hidden=false;document.body.style.overflow="hidden";LB.querySelector(".lbx").focus();};
-const lbClose=()=>{LB.hidden=true;document.body.style.overflow="";if(opener)opener.focus();};
+const lbClose=()=>{LB.hidden=true;if(ALV.hidden)document.body.style.overflow="";if(opener)opener.focus();};
 grid.addEventListener("click",e=>{const b=e.target.closest(".st");if(b)lbOpen(+b.dataset.j,b);});
 LB.addEventListener("click",e=>{if(e.target.closest(".lbx")||e.target===LB)lbClose();else if(e.target.closest(".lbp"))lbShow(lj-1);else if(e.target.closest(".lbn"))lbShow(lj+1);});
 document.addEventListener("keydown",e=>{if(LB.hidden)return;if(e.key==="Escape")lbClose();if(e.key==="ArrowLeft")lbShow(lj-1);if(e.key==="ArrowRight")lbShow(lj+1);});
