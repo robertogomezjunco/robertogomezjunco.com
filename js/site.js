@@ -7,6 +7,7 @@ const plat=[["x","X","@rgomezjunco",1100,"1.1 M","https://x.com/rgomezjunco"],["
 const mx=1100;
 document.getElementById("plat").innerHTML=plat.map(p=>`<a class="prow" href="${p[5]}"><div class="pname"><svg class="ico" aria-hidden="true"><use href="#i-${p[0]}"/></svg><span>${p[1]}<small>${p[2]}</small></span></div><div class="ptrack${p[3]?"":" none"}">${p[3]?`<div style="width:${(p[3]/mx*100).toFixed(1)}%"></div>`:""}</div><div class="pval${p[3]?"":" t"}">${p[4]}</div></a>`).join("");
 const v=[["Facebook",6.7,"6.7 M"],["YouTube",2.4,"2.4 M"],["TikTok",1.4,"1.4 M"],["Instagram",0.67,"670 K"]];
+{const f=plat.reduce((a,p)=>a+p[3],0)/1000, w=v.reduce((a,d)=>a+d[1],0); const m=x=>x.toFixed(1).replace(/\.0$/,"")+" M"; document.getElementById("totF").textContent=m(f); document.getElementById("totV").textContent=m(w);}
 document.getElementById("views").innerHTML=v.map(d=>`<div class="vrow"><span>${d[0]}</span><div class="ptrack"><div style="width:${(d[1]/6.7*100).toFixed(1)}%"></div></div><b>${d[2]}</b></div>`).join("");
 const tr=document.getElementById("carTrack"),dots=[...document.querySelectorAll("#carDots i")];
 const go=d=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);const n=(i+d+dots.length)%dots.length;tr.scrollTo({left:n*tr.clientWidth,behavior:"smooth"});};
