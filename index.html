@@ -295,6 +295,20 @@ footer .soc a{display:inline-flex;align-items:center;justify-content:center;min-
 @media(max-width:760px){.halves{grid-template-columns:1fr;gap:12px}.hx{border:1px solid #2e4263;border-radius:6px;padding:14px 16px}.hx summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;min-height:44px}.dx{border-color:#3d5274}.dx summary h3{margin:0}.hx summary::after{content:"+";font:700 28px/1 Inter,sans-serif;color:var(--gold)}.hx[open] summary::after{content:"–"}.hx summary p{margin:0!important}.hx[open] summary{margin-bottom:18px}}
 @media(max-width:1260px){.pscroll{overflow-x:auto;margin-inline:calc(-1*max(5vw,16px));padding:4px max(5vw,16px) 12px}.pitch{min-width:1140px}.swipe{display:block}}
 @media(max-width:720px){nav .wrap>a:not(.btn){display:none}.mbtn{display:flex}nav .wrap{gap:10px}nav .long{display:none}.cols{grid-template-columns:minmax(0,1fr)}.cols>div{border-right:0;margin-right:0;border-bottom:1px solid var(--rule)}.dec{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-flow:row}.books{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.book{flex:0 0 42%;scroll-snap-align:start}.prow{grid-template-columns:minmax(0,1fr) 72px;gap:6px 10px}.prow .ptrack{grid-column:1/-1;grid-row:2}}
+
+.yclink{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:8px 0;min-height:40px;background:none;border:0;border-bottom:1px solid var(--gold);color:var(--gold);font:600 14px Inter,sans-serif;cursor:pointer}
+.yclink:hover{color:#fff;border-color:#fff}
+#yc{position:fixed;inset:0;z-index:90;background:rgba(5,12,24,.72);display:flex;align-items:center;justify-content:center;padding:24px}
+#yc[hidden]{display:none!important}
+#yc .pane{position:relative;background:#fbf8f1;color:#1b2333;width:min(680px,100%);max-height:88vh;overflow:auto;border-radius:6px;padding:44px clamp(22px,5vw,56px) 36px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+#yc .k{font:700 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9a7a2e;margin:0 0 6px}
+#yc h3{font:800 28px/1.15 Inter,sans-serif;margin:0 0 22px;color:#0b1f3a}
+#yc .txt p{font:400 19px/1.7 "Source Serif 4",Georgia,serif;margin:0 0 .9em;text-indent:1.4em}
+#yc .txt p:first-child{text-indent:0}
+#yc .src{margin-top:26px;padding-top:18px;border-top:1px solid #e3dccb;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;font:14px/1.5 Inter,sans-serif;color:#5b6577}
+#yc .src a{background:#0b1f3a;color:#fff;text-decoration:none;padding:10px 16px;border-radius:4px;font-weight:600}
+#yc .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:50%;background:#efe8d8;color:#0b1f3a;font:700 20px Inter,sans-serif;cursor:pointer}
+@media(max-width:760px){#yc{align-items:flex-end;padding:0}#yc .pane{max-height:92vh;border-radius:14px 14px 0 0;padding-top:52px}#yc .txt p{font-size:18px}}
 </style>
 </head>
 <body>
@@ -484,6 +498,7 @@ footer .soc a{display:inline-flex;align-items:center;justify-content:center;min-
   <span class="soc"><a href="https://x.com/rgomezjunco" aria-label="X" title="X"><svg class="ico"><use href="#i-x"/></svg></a><a href="https://www.facebook.com/rgomezjunco" aria-label="Facebook" title="Facebook"><svg class="ico"><use href="#i-facebook"/></svg></a><a href="https://www.youtube.com/@rgomezjunco" aria-label="YouTube" title="YouTube"><svg class="ico"><use href="#i-youtube"/></svg></a><a href="https://www.tiktok.com/@robertogomezjunco" aria-label="TikTok" title="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a><a href="https://www.instagram.com/robertogomezjunco" aria-label="Instagram" title="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a><a href="https://www.threads.net/@robertogomezjunco" aria-label="Threads" title="Threads"><svg class="ico"><use href="#i-threads"/></svg></a><a href="https://open.spotify.com/show/6sBVJliM6WbaRogFRi3ZrN" aria-label="Spotify" title="Spotify"><svg class="ico"><use href="#i-spotify"/></svg></a><a href="https://www.amazon.com.mx/stores/Roberto-G%C3%B3mez-Junco/author/B076CZGC1V">Amazon</a></span>
 </div></footer>
 
+<div id="yc" hidden role="dialog" aria-modal="true" aria-labelledby="ycT"><div class="pane"><button class="x" aria-label="Cerrar">✕</button><p class="k" id="ycY"></p><h3 id="ycT"></h3><div class="txt" id="ycB"></div><div class="src"><span>Fragmento de <i>Yo Conmigo</i> (2023), de Roberto Gómez Junco.</span><a href="https://a.co/d/08xFR4fQ" target="_blank" rel="noopener">Conseguir el libro</a></div></div></div>
 <script src="js/site.js" defer></script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "74b96e867a4c49d8ae0a8b622d3546bb"}'></script>
 </body>
