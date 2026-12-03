@@ -45,7 +45,7 @@ let cur=null,pin=false;
 const sheet=()=>matchMedia("(hover:none),(max-width:760px)").matches;
 const fill=b=>{let img="",cls="",body="";TIP.dataset.pos="";
  if(b.dataset.book!==undefined){const k=books[+b.dataset.book];img=`img/libros/${k[1]}.webp`;cls="cover";body=`<span class="y">${k[3]}</span><b>${k[0]}</b><a class="amz" href="${k[2]}">Ver en Amazon</a>`;}
- else{const li=document.getElementById(b.dataset.ref);img=li.dataset.img||"";cls=li.dataset.clip?"clip":(li.dataset.tall?"tall":"");TIP.dataset.pos=li.dataset.pos||"";body=`<span class="y">${b.dataset.head||li.querySelector(".y").textContent}</span>`+(b.dataset.name?`<b>${b.dataset.name}</b>`:"")+[...li.children].filter(c=>!c.classList.contains("y")&&!(b.dataset.name&&c.tagName==="B")).map(c=>c.outerHTML).join("");}
+ else{const li=document.getElementById(b.dataset.ref);img=li.dataset.img||"";cls=li.dataset.clip?"clip":(li.dataset.tall?"tall":"");TIP.dataset.pos=li.dataset.pos||"";body=`<span class="y">${b.dataset.head||li.querySelector(".y").textContent}</span>`+(b.dataset.name?`<b>${b.dataset.name}</b>`:"")+[...li.children].filter(c=>!c.classList.contains("yclink")&&!c.classList.contains("y")&&!(b.dataset.name&&c.tagName==="B")).map(c=>c.outerHTML).join("");}
  TIP.innerHTML=`<button type="button" class="x" aria-label="Cerrar">×</button>${img?`<img class="${cls}" src="${img}" alt=""${TIP.dataset.pos?` style="object-position:${TIP.dataset.pos}"`:""}>`:""}<div class="tb">${body}</div>`;};
 const hide=()=>{TIP.hidden=true;if(cur)cur.classList.remove("on");cur=null;pin=false;};
 const show=(b,p)=>{if(cur)cur.classList.remove("on");cur=b;pin=!!p;b.classList.add("on");fill(b);TIP.hidden=false;
