@@ -212,6 +212,23 @@ nav .btn{padding:8px 14px;font-size:14px;min-height:38px;gap:.28em}
 .facts span{display:block;font:500 14px/1.4 Inter,sans-serif;color:#b9c5d8}
 .video{background:var(--navy2);color:#fff}
 .video .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.6fr);gap:clamp(24px,4vw,56px);align-items:center}
+.reci{background:var(--bg);color:var(--ink)}
+.rhead{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.rhead h2{margin:0}
+.rall{font:600 14px Inter,sans-serif;color:var(--bar);text-decoration:none;border-bottom:1px solid currentColor}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.rdate{font:600 13px/1.4 Inter,sans-serif;color:var(--mute);margin:14px 0 4px;text-transform:uppercase;letter-spacing:.06em}
+.rtitle{font-size:clamp(20px,1.9vw,26px);line-height:1.25;margin:0;color:var(--ink)}
+.rside{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.rside li{display:grid;grid-template-columns:minmax(0,46%) minmax(0,1fr);gap:14px;align-items:start}
+.rside .player{border-radius:3px}.rside .player .pbtn span{width:40px;height:40px}.rside .player .pbtn span::after{border-width:8px 0 8px 13px;margin-left:3px}
+.rside b{display:block;font:600 15px/1.35 Inter,sans-serif;color:var(--ink)}
+.rside small{display:block;font:600 12px Inter,sans-serif;color:var(--mute);margin-top:6px;text-transform:uppercase;letter-spacing:.05em}
+.follow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:clamp(28px,3vw,40px);padding-top:22px;border-top:1px solid var(--rule)}
+.follow>span{font:600 13px Inter,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.08em;margin-right:6px}
+.follow a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;color:var(--ink);text-decoration:none;font:600 14px Inter,sans-serif}
+.follow a:hover{border-color:var(--gold)}.follow .ico{width:18px;height:18px}
+@media(max-width:760px){.rgrid{grid-template-columns:1fr}.follow a b{display:none}.follow a{padding:0 12px}.follow>span{flex-basis:100%}}
 .player{display:block;position:relative;aspect-ratio:16/9;background:#000 center/cover no-repeat;border-radius:4px;overflow:hidden}
 .player .pbtn{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(0deg,rgba(8,22,41,.55),rgba(8,22,41,.1));cursor:pointer;display:grid;place-items:center}
 .player .pbtn span{width:84px;height:84px;border-radius:50%;background:var(--gold);display:grid;place-items:center}
@@ -336,6 +353,25 @@ footer .soc a{display:inline-flex;align-items:center;justify-content:center;min-
     </div>
   </div>
 </header>
+
+<section class="band reci" id="reciente" aria-labelledby="treci" hidden>
+<div class="wrap">
+  <div class="rhead"><h2 id="treci">Lo más reciente</h2><a class="rall" href="https://www.youtube.com/@rgomezjunco/videos">Ver todos sus videos en YouTube →</a></div>
+  <div class="rgrid">
+    <div class="rmain"><a class="player" id="rp" href="https://www.youtube.com/@rgomezjunco/videos" aria-label="Reproducir el video más reciente"><span class="pbtn"><span></span></span></a><p class="rdate" id="rd"></p><h3 class="rtitle" id="rt"></h3></div>
+    <ol class="rside" id="rs" aria-label="Videos anteriores"></ol>
+  </div>
+  <div class="follow"><span>Síguelo en</span>
+    <a href="https://x.com/rgomezjunco" aria-label="X"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg><b>X</b></a>
+    <a href="https://www.facebook.com/rgomezjunco" aria-label="Facebook"><svg class="ico" aria-hidden="true"><use href="#i-facebook"/></svg><b>Facebook</b></a>
+    <a href="https://www.youtube.com/@rgomezjunco" aria-label="YouTube"><svg class="ico" aria-hidden="true"><use href="#i-youtube"/></svg><b>YouTube</b></a>
+    <a href="https://www.tiktok.com/@robertogomezjunco" aria-label="TikTok"><svg class="ico" aria-hidden="true"><use href="#i-tiktok"/></svg><b>TikTok</b></a>
+    <a href="https://www.instagram.com/robertogomezjunco" aria-label="Instagram"><svg class="ico" aria-hidden="true"><use href="#i-instagram"/></svg><b>Instagram</b></a>
+    <a href="https://www.threads.net/@robertogomezjunco" aria-label="Threads"><svg class="ico" aria-hidden="true"><use href="#i-threads"/></svg><b>Threads</b></a>
+  </div>
+</div>
+</section>
+
 
 <header class="band win tlhead" aria-labelledby="t90">
   <div class="win-bg hero-bg" aria-hidden="true"><img src="img/estadio.webp" alt="" width="1150" height="1280" loading="lazy"></div>
