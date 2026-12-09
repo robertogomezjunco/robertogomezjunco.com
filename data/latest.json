@@ -1,6 +1,12 @@
 {
  "videos": [
   {
+   "id": "CWP0AMJpaGo",
+   "title": "POBRE ANÁLISIS | La incapacidad para opinar sin camiseta puesta",
+   "published": "2026-12-09T00:00:29+00:00",
+   "thumb": "img/yt/CWP0AMJpaGo.jpg"
+  },
+  {
    "id": "sec3GrzEGA4",
    "title": "Los golazos de Antonio \"Turco\" Mohamed",
    "published": "2026-12-07T18:43:16+00:00",
@@ -11,12 +17,6 @@
    "title": "CHIVAS EN LA FINAL | Guadalajara vs Monterrey | Semifinal Vuelta Apertura 2026 Liga MX",
    "published": "2026-12-07T05:13:06+00:00",
    "thumb": "img/yt/8bnsM8qNCsc.jpg"
-  },
-  {
-   "id": "X3RyvSOBv2o",
-   "title": "CRUZ AZUL EN LA FINAL | Cruz Azul vs Toluca | Semifinal Vuelta Apertura 2026 Liga MX",
-   "published": "2026-12-06T05:45:13+00:00",
-   "thumb": "img/yt/X3RyvSOBv2o.jpg"
   }
  ]
 }
