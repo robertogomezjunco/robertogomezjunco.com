@@ -1,6 +1,12 @@
 {
  "videos": [
   {
+   "id": "YllZShy-q9A",
+   "title": "Cruz Azul vs. Chivas: la Final entre los dos mejores equipos del Apertura 2026",
+   "published": "2026-12-10T04:38:02+00:00",
+   "thumb": "img/yt/YllZShy-q9A.jpg"
+  },
+  {
    "id": "jTpjmqYDIgU",
    "title": "Una de las más grandes leyendas del futbol mexicano, Fernando Bustos",
    "published": "2026-12-09T16:00:12+00:00",
@@ -11,12 +17,6 @@
    "title": "POBRE ANÁLISIS | La incapacidad para opinar sin camiseta puesta",
    "published": "2026-12-09T00:00:29+00:00",
    "thumb": "img/yt/CWP0AMJpaGo.jpg"
-  },
-  {
-   "id": "sec3GrzEGA4",
-   "title": "Los golazos de Antonio \"Turco\" Mohamed",
-   "published": "2026-12-07T18:43:16+00:00",
-   "thumb": "img/yt/sec3GrzEGA4.jpg"
   }
  ]
 }
