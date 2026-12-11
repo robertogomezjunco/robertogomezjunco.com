@@ -1,6 +1,12 @@
 {
  "videos": [
   {
+   "id": "xkC-kzjDGww",
+   "title": "LE SALIÓ BARATO A CHIVAS | Cruz Azul vs Guadalajara | Ida Gran Final Apertura 2026 Liga MX",
+   "published": "2026-12-11T15:19:40+00:00",
+   "thumb": "img/yt/xkC-kzjDGww.jpg"
+  },
+  {
    "id": "YllZShy-q9A",
    "title": "POR MUCHO LOS MEJORES | Cruz Azul vs. Chivas: la Final entre los dos mejores del Apertura 2026",
    "published": "2026-12-10T04:38:02+00:00",
@@ -11,12 +17,6 @@
    "title": "Una de las más grandes leyendas del futbol mexicano, Fernando Bustos",
    "published": "2026-12-09T16:00:12+00:00",
    "thumb": "img/yt/jTpjmqYDIgU.jpg"
-  },
-  {
-   "id": "CWP0AMJpaGo",
-   "title": "POBRE ANÁLISIS | La incapacidad para opinar sin camiseta puesta",
-   "published": "2026-12-09T00:00:29+00:00",
-   "thumb": "img/yt/CWP0AMJpaGo.jpg"
   }
  ]
 }
