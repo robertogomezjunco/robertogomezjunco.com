@@ -113,7 +113,7 @@ const fecha=iso=>{const d=new Date(iso),z={timeZone:"America/Monterrey"},k=x=>x.
 const play=(a,v)=>{a.href="https://www.youtube.com/watch?v="+encodeURIComponent(v.id);a.setAttribute("aria-label","Reproducir: "+v.title);
  if(v.thumb)a.style.backgroundImage='url("'+v.thumb.replace(/[^\w\/.-]/g,"")+'")';
  a.addEventListener("click",e=>{if(!live)return;e.preventDefault();const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(v.id)+"?autoplay=1&rel=0";f.title=v.title;f.allow="autoplay; encrypted-media; picture-in-picture";f.allowFullscreen=true;a.replaceChildren(f);},{once:true});};
-fetch("data/latest.json?h="+Math.floor(Date.now()/36e5)).then(r=>r.ok?r.json():null).then(d=>{const vs=d&&d.videos;if(!vs||!vs.length)return;
+fetch("data/latest.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{const vs=d&&d.videos;if(!vs||!vs.length)return;
  const v=vs[0];play(document.getElementById("rp"),v);document.getElementById("rt").textContent=v.title;document.getElementById("rd").textContent=fecha(v.published);
  document.getElementById("rs").replaceChildren(...vs.slice(1).map(w=>{const li=document.createElement("li"),a=document.createElement("a"),t=document.createElement("div"),b=document.createElement("b"),s=document.createElement("small");
   a.className="player";a.innerHTML='<span class="pbtn"><span></span></span>';play(a,w);b.textContent=w.title;s.textContent=fecha(w.published);t.append(b,s);li.append(a,t);return li;}));
